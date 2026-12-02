@@ -269,6 +269,40 @@
   .tellme textarea.field{resize:vertical;min-height:120px;line-height:1.5;font-family:inherit}
   .tellme .fineprint{margin-top:14px;font-size:12px;color:var(--lavender-dim)}
 
+  /* Rotating headline, same as the homepage (2 Dec) */
+  h1.hq-set{display:grid}
+  h1 .hq{display:block;grid-area:1/1;opacity:0;pointer-events:none;transition:opacity .9s ease}
+  h1 .hq.is-on{opacity:1;pointer-events:auto}
+  h1 .hq > span{display:block;color:var(--slate);font-weight:400}
+  @media(prefers-reduced-motion:reduce){h1 .hq{transition:none}}
+  /* How it works as plain text on the cream (2 Dec) */
+  .band .how{background:none;border:0;border-radius:0;padding:0;margin-top:40px;text-align:center}
+  .band .how p{font-size:14.5px;line-height:1.65;color:var(--lavender-dim);max-width:340px;margin-left:auto;margin-right:auto}
+  .band .how p + p{margin-top:10px}
+  .band .how .price{margin-top:10px;font-size:14.5px;color:var(--lavender-dim)}
+  /* The Owner Session explained in the footer (2 Dec) */
+  .session{max-width:430px;margin:0 auto;text-align:center}
+  .session .eyebrow{padding-top:0}
+  .session h2{margin-top:12px;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:27px;line-height:1.25}
+  .session h2 a{color:var(--cream);text-decoration:none}
+  .session .lead{margin-top:12px;font-size:15px;line-height:1.6;color:var(--cream);opacity:.88}
+  .session .meta{margin-top:14px;font-size:13px;color:var(--slate);letter-spacing:.02em}
+  .session .more{margin-top:14px;font-size:14px}
+  .session .more a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(201,161,74,.45);padding-bottom:2px}
+  /* Real estate and qualifier doors (2 Dec) */
+  .doors{max-width:430px;margin:0 auto 34px;text-align:center}
+  .doors .eyebrow{padding-top:0;font-size:11px}
+  .doors h2{margin-top:12px;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:27px;line-height:1.25;color:var(--cream)}
+  .door{display:flex;align-items:center;gap:14px;margin-top:14px;padding:14px 16px;border:1px solid rgba(201,161,74,.55);border-radius:10px;background:rgba(244,237,223,.04);text-decoration:none;text-align:left}
+  .doors h2 + .door{margin-top:20px}
+  .door img{width:56px;height:56px;border-radius:10px;object-fit:cover;flex:none;background:#f4eddf;border:1px solid var(--gold)}
+  .door img.mark{object-fit:contain;padding:5px}
+  .door .t{flex:1;min-width:0}
+  .door .t b{display:block;font-weight:600;font-size:16.5px;color:var(--cream);line-height:1.3}
+  .door .t small{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:var(--slate)}
+  .door .go{flex:none;color:var(--gold);font-size:20px}
+  .door:active{border-color:var(--gold2)}
+  .foot-band .rule{margin:0 auto 26px}
 </style>
 <link rel="apple-touch-icon" sizes="180x180" href="/images/icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
@@ -326,7 +360,7 @@
     <img class="brand-mark" src="/images/ob-logo-light.webp" width="512" height="512" alt="Owners Behind It">
     <p class="eyebrow">After We Meet</p>
     <img class="avatar" src="/images/robert-pocket-avatar.jpg" width="600" height="600" alt="Robert T. Szigeti">
-    <h1>You hired help. So why does every inquiry and quote still <em>wait on you?</em></h1>
+    <h1 class="hq-set"><span class="hq is-on"><span>Ask yourself.</span> Could your business run for a week <em>without you?</em></span><span class="hq" aria-hidden="true"><span>You hired help.</span> So why does every inquiry and quote still <em>wait on you?</em></span></h1>
     <hr class="rule">
 
     <div class="note">
@@ -348,8 +382,8 @@
 
     <div class="how">
       <p>A short conversation about your project, how I work, and whether we’re a good fit.</p>
-      <p>If the project is clear, I prepare a proposal. If finding the direction is the work, The Owner Session is a paid working session with a written summary.</p>
-      <p class="price">Projects start at three thousand, quoted custom after we talk.</p>
+      <p>If the project is clear, I prepare a proposal.</p>
+      <p class="price">A two-page Starting Point from $1,500. Custom websites from $3,000, quoted after we talk.</p>
     </div>
 
 
@@ -423,12 +457,20 @@
   </div>
 
   <div class="foot-band">
-    <div class="foot">
-      <p class="pocket-offer"><a href="https://ownersbehindit.com/owner-session">The Owner Session, $347</a><br>Ninety minutes about the business you built, and a written summary within three days.</p>
+    <div class="doors">
+      <p class="eyebrow">Here for something else?</p>
+      <h2>I also work in real estate and with Florida contractors.</h2>
+      <a class="door" href="https://therobertszigeti.com/pocket"><img src="https://therobertszigeti.com/robert-pocket-photo.jpg" width="480" height="480" alt=""><span class="t"><b>Real estate</b><small>Fix and flips and creative deals around Palm Coast and Orlando.</small></span><span class="go">&rarr;</span></a>
+      <a class="door" href="https://therobertszigeti.com/pocket-qualifind"><img class="mark" src="https://therobertszigeti.com/qualifind-mark.png" width="512" height="512" alt=""><span class="t"><b>Need a licensed qualifier?</b><small>For Florida contractors who need a qualifier to take on the work.</small></span><span class="go">&rarr;</span></a>
     </div>
-    <div class="switch">
-      <a href="https://therobertszigeti.com/pocket"><img src="https://therobertszigeti.com/robert-pocket-photo.jpg" width="480" height="480" alt=""><span>Here about real estate? &rarr;</span></a>
-      <a href="https://therobertszigeti.com/pocket-qualifind"><img src="https://therobertszigeti.com/qualifind-mark.png" width="512" height="512" alt=""><span>Need a licensed qualifier? &rarr;</span></a>
+    <hr class="rule">
+    <div class="foot session">
+      <p class="eyebrow">Not sure what you need yet?</p>
+      <h2><a href="https://ownersbehindit.com/owner-session">The Owner Session</a></h2>
+      <p class="lead">For when you&rsquo;re just starting out, or you know something has to change but not what. We sit down for ninety minutes and talk about the business you built.</p>
+      <p class="lead">Within three days you get it back in writing: what makes your work yours, a first line for your homepage, and my honest take on the next step.</p>
+      <p class="meta">$347, and it comes off a build within 30 days</p>
+      <p class="more"><a href="https://ownersbehindit.com/owner-session">How The Owner Session works &rarr;</a></p>
     </div>
   </div>
 </div>
@@ -618,6 +660,19 @@
       btn.disabled=false;$('sd-talk').disabled=false;
     });
   });
+})();
+</script>
+<script>
+/* Hero headline: two questions take turns, same as the homepage */
+(function(){
+  var qs=[].slice.call(document.querySelectorAll('h1.hq-set .hq'));
+  if(qs.length<2||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var n=0;
+  setInterval(function(){
+    qs[n].classList.remove('is-on');qs[n].setAttribute('aria-hidden','true');
+    n=(n+1)%qs.length;
+    qs[n].classList.add('is-on');qs[n].removeAttribute('aria-hidden');
+  },7000);
 })();
 </script>
 </body>
