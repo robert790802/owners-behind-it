@@ -1421,7 +1421,12 @@
   .cc-quotes{list-style:none;margin:2.4rem 0 0;padding:2rem 0 0;border-top:1px solid rgba(245,239,225,.14);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem clamp(2rem,5vw,4.5rem)}
   .cc-quotes li{position:relative;padding-left:1.1rem;color:rgba(245,239,225,.85);line-height:1.6}
   .cc-quotes li::before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--gold,#c9a14a)}
-  @media(max-width:900px){.cc-price-head,.cc-quotes{grid-template-columns:1fr}}</style>
+  @media(max-width:900px){.cc-price-head,.cc-quotes{grid-template-columns:1fr}}
+  .cc-care-head{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,5vw,4.5rem);align-items:end}
+  .cc-care-head .feat-lead{margin:0;max-width:60ch}
+  .cc-care-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem clamp(1.5rem,3vw,2.5rem);margin-top:2.2rem!important;padding-top:2rem!important;border-top:1px solid var(--line,rgba(10,22,40,.12))}
+  .cc-care-list li{margin:0!important}
+  @media(max-width:900px){.cc-care-head{grid-template-columns:1fr;gap:1rem}.cc-care-list{grid-template-columns:1fr}}</style>
 <link rel="apple-touch-icon" sizes="180x180" href="/images/icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
@@ -1602,21 +1607,22 @@
   </section>
 
   <section class="feat cream" id="care" aria-labelledby="care-title">
-    <div class="shell feat-grid">
-      <div class="feat-text">
-        <span class="eyebrow">Optional monthly plan</span>
-        <h2 id="care-title">What the monthly plan covers.</h2>
+    <div class="shell">
+      <div class="cc-care-head">
+        <div>
+          <span class="eyebrow">Optional monthly plan</span>
+          <h2 id="care-title">What the monthly plan covers.</h2>
+        </div>
         <p class="feat-lead">Every build includes a sit-down around ninety days after launch, because I want to know how the business is doing, not just the website. After launch, an optional plan keeps the site current. What it includes and costs depends on your business, and we work that out together before the build.</p>
-        <ul class="dots">
-          <li><strong>Small updates, same day.</strong> New prices, a new photo, new hours, a new team member. Text me and it&rsquo;s done that day.</li>
-          <li><strong>Hosting and security.</strong> No separate hosting bill. The site stays secure and running.</li>
-          <li><strong>Your Google profile stays current.</strong> Hours, photos and details match the business.</li>
-          <li><strong>The numbers, sent to you.</strong> How many people visit, how they find you, how you show up on Google.</li>
-          <li><strong>New pages and new tools are quoted on their own,</strong> so you know the price before I start.</li>
-        </ul>
-        <p class="feat-link">Plans start at $99 a month. The first six months, then month to month. You own the domain, the site and the Google profile from day one.</p>
       </div>
-      <figure class="slot cc-port"><img src="/images/paola-behind-the-lens.jpg" width="900" height="1347" loading="lazy" alt="Paola Ohlson behind the camera"></figure>
+      <ul class="dots cc-care-list">
+        <li><strong>Small updates, same day.</strong> New prices, a new photo, new hours, a new team member. Text me and it&rsquo;s done that day.</li>
+        <li><strong>Hosting and security.</strong> No separate hosting bill. The site stays secure and running.</li>
+        <li><strong>Your Google profile stays current.</strong> Hours, photos and details match the business.</li>
+        <li><strong>The numbers, sent to you.</strong> How many people visit, how they find you, how you show up on Google.</li>
+        <li><strong>New pages and new tools are quoted on their own,</strong> so you know the price before I start.</li>
+        <li><strong>Plans start at $99 a month.</strong> The first six months, then month to month. You own the domain, the site and the Google profile from day one.</li>
+      </ul>
     </div>
   </section>
   <section class="invite2 invite-bg" id="invite" aria-labelledby="invite-title">
