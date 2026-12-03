@@ -31,7 +31,7 @@
     --lavender-dim:#746d80;
     --ink:#302d38;
     --line:rgba(10,22,40,.13);
-    --display:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,sans-serif;
+    --display:"Cormorant Garamond",Georgia,serif;
     --question:"Cormorant Garamond",Georgia,serif;
     --body:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,sans-serif;
     --page:1180px;
@@ -54,8 +54,8 @@
     color:var(--navy);
     font-family:var(--display);
     font-weight:500;
-    letter-spacing:-.02em;
-    line-height:1.12;
+    letter-spacing:0;
+    line-height:1.1;
   }
   h1{font-size:clamp(3.15rem,6.6vw,6.1rem)}
   h2{font-size:clamp(1.8rem,2.5vw,2.45rem)}
@@ -1258,7 +1258,114 @@
   .hero .hero-grid{align-items:start}
   .walk{align-self:start;min-height:0;margin-top:2.6rem}
   @media(max-width:900px){.walk{min-height:0;margin-top:.5rem}}
-</style>
+
+  /* preview 2 Dec: serif headlines, photo in the hero */
+  .hero h1{font-size:clamp(2.9rem,5.2vw,5rem)}
+  .hero h1 span{color:var(--lavender)}
+  .hero h1 em{color:var(--gold-light);font-style:italic}
+  .hero h1 em::after{display:none}
+  .hero .hero-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center}
+  .hero-photo{margin:0;border:1px solid rgba(201,161,74,.45);border-radius:6px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+  .hero-photo img{display:block;width:100%;height:auto}
+  .walk-band{background:linear-gradient(180deg,#132440,var(--navy));color:var(--cream);padding:clamp(3rem,6vh,4.5rem) 0;border-top:1px solid rgba(201,161,74,.18)}
+  .walk-band-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,1fr);gap:clamp(2rem,6vw,6rem);align-items:start}
+  .walk-band h2{color:var(--cream);margin-top:.6rem;max-width:18ch}
+  .walk-band .walk{min-height:0}
+  @media(max-width:900px){.hero-grid,.walk-band-grid{grid-template-columns:1fr}.hero-photo{margin-top:.5rem}}
+  /* homepage redesign preview: calmer type, cream cards */
+  h2{font-size:clamp(1.8rem,2.6vw,2.5rem)!important}
+  .feat,.close,.method{padding-top:clamp(5rem,10vh,7rem);padding-bottom:clamp(5rem,10vh,7rem)}
+  .whatido .method-grid{border-top:1px solid var(--line);grid-template-columns:repeat(3,1fr)}
+  .whatido .method-card{border-left:1px solid var(--line)}
+  .whatido .method-card:first-child{border-left:0}
+  .whatido .method-card .number{color:var(--gold-ink,#8f6e29)}
+  .whatido .method-card h3{color:var(--navy);font-size:1.55rem}
+  .whatido .method-card p{color:var(--ink);opacity:.8}
+  .whatido .method-intro{color:var(--ink);opacity:.75}
+  .whatido .card-link{margin-top:1rem}
+  .whatido .card-link a{color:var(--navy);font-weight:600;font-size:.95rem;border-bottom:1px solid rgba(201,161,74,.6);padding-bottom:2px}
+  @media(max-width:900px){.whatido .method-grid{grid-template-columns:1fr}.whatido .method-card{border-left:0;border-top:1px solid var(--line);padding-left:0}}
+  .what-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,3vw,2.5rem)}
+  .what-card h3{color:var(--navy);font-size:1.5rem;margin:1.2rem 0 .5rem}
+  .what-card p{color:var(--ink);opacity:.8;font-size:.98rem;line-height:1.6}
+  .what-shot{margin:0;height:230px;background:var(--paper);border:1px solid rgba(201,161,74,.4);border-radius:6px;display:flex;align-items:center;justify-content:center;padding:14px;overflow:hidden}
+  .what-shot img{max-width:100%;max-height:100%;width:auto;height:auto;display:block;border-radius:3px}
+  .whatido .method-head{margin-bottom:2.2rem}
+  .close{padding-top:clamp(4rem,8vh,5rem)!important;padding-bottom:clamp(3.5rem,7vh,4.5rem)!important}
+  .close-actions{margin:1.6rem 0 .4rem;display:flex;justify-content:center}
+  .close .tm{margin-top:2rem}
+  .site-footer{background:var(--cream)!important;color:var(--ink)!important;border-top:1px solid var(--line)!important}
+  .site-footer a{color:var(--gold-ink,#8f6e29)!important}
+  .site-footer small,.site-footer p{color:var(--ink)!important;opacity:.8}
+  .site-footer summary,.site-footer .fq-l{color:#8f6e29!important}
+  @media(max-width:900px){.what-grid{grid-template-columns:1fr}}
+  .how-start{max-width:380px}
+  .how-label{display:block;color:#8f6e29;font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.5rem}
+  .how-start p{color:var(--ink);opacity:.8;font-size:1rem;line-height:1.6}
+  .invite2{background:linear-gradient(145deg,var(--navy),var(--navy-2));color:var(--cream);padding:clamp(3.5rem,7vh,4.5rem) 0}
+  .invite2-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+  .invite2 h2{color:var(--cream);margin:.6rem 0 .9rem;max-width:22ch}
+  .invite2 p{color:var(--lavender)}
+  .invite2 .button{margin-top:1.3rem}
+  .invite2 .tm-or2{margin:1.8rem 0 .2rem;font-size:.95rem;color:var(--cream)}
+  .invite2 .tm{margin:0;padding:0;border:0;max-width:420px;text-align:left}
+  .invite2 .tm-name{display:none}
+  .invite2 .stage.on#sd-idle{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+  .invite2 .mic-btn{width:64px;height:64px}
+  .invite2 .mic-btn svg{width:24px;height:24px}
+  .invite2 .mic-label{margin:0}
+  .invite2 .type-link{margin:0}
+  .invite2 .fineprint{font-size:.75rem;color:var(--lavender-dim);margin-top:.8rem}
+  .invite2-photo{margin:0}
+  .invite2-photo img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid rgba(201,161,74,.4)}
+  .invite2-photo figcaption{margin-top:.7rem;font-size:.85rem;color:var(--lavender);line-height:1.5}
+  @media(max-width:900px){.invite2-grid{grid-template-columns:1fr}.invite2-photo{max-width:320px}}
+  .what-head{max-width:820px;margin-bottom:2.4rem}
+  .what-head h2{margin:.6rem 0 1rem}
+  .what-lead{color:var(--ink);opacity:.82;font-size:1.08rem;line-height:1.65;max-width:720px}
+  .invite-bg{background:linear-gradient(rgba(10,22,40,.82),rgba(10,22,40,.9)),url("/images/owner-session-sitdown.jpg") center 40%/cover no-repeat,var(--navy-2)!important;text-align:center}
+  .invite-bg .invite2-grid{display:block}
+  .invite-bg .invite2-text{max-width:760px;margin:0 auto}
+  .invite-bg .eyebrow{justify-content:center}
+  .invite-bg h2{margin-left:auto;margin-right:auto}
+  .invite-bg .tm{margin:0 auto}
+  .invite-bg .stage.on#sd-idle{justify-content:center}
+  .what-head{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);align-items:end;max-width:none!important}
+  .what-head h2{margin-bottom:0!important}
+  .what-lead{margin:0;max-width:none}
+  .what-grid{grid-template-rows:auto auto 1fr auto}
+  .what-card{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}
+  .what-card .card-link{margin-top:1.1rem;align-self:end}
+  @media(max-width:900px){.what-head{grid-template-columns:1fr}.what-grid{grid-template-rows:none}.what-card{grid-row:auto;grid-template-rows:none}}
+  .what-head{display:block!important;margin-bottom:2.4rem}
+  .what-head h2{max-width:none}
+  @media(min-width:901px){
+    .site-header .nav{display:flex;align-items:center;gap:clamp(2.5rem,6vw,5rem)}
+    .site-header .nav-links{flex:1;margin-left:0!important;justify-content:space-between;gap:1rem}
+  }
+  .ninety{margin-top:clamp(2.75rem,5vh,3.5rem);padding-top:clamp(2.5rem,4.5vh,3.25rem);border-top:1px solid rgba(245,239,225,.15);align-items:center}
+  .ninety .ninety-title{font-family:var(--display);font-weight:500;color:var(--cream);font-size:clamp(1.5rem,2vw,1.9rem);line-height:1.2;margin:0 0 .8rem;max-width:24ch}
+  .ninety .dots li{color:rgba(245,239,225,.82)}.ninety .dots strong{color:var(--cream)}
+  .ninety-video{margin:0;width:100%}
+  .ninety-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:6px;background:#101c2b;box-shadow:0 14px 32px rgba(0,0,0,.3)}
+  .ninety-video figcaption{margin-top:.75rem;font-size:.9rem;color:rgba(245,239,225,.62)}
+  .ninety-video figcaption a{color:var(--cream);font-weight:600;border-bottom:1px solid rgba(201,161,74,.6)}
+  .intro-player figcaption{margin-top:.75rem;font-size:.85rem;color:var(--lavender-dim);text-align:center;line-height:1.5}
+  .intro-transcript{margin-top:1.3rem;font-size:.95rem;color:var(--lavender-dim)}.intro-transcript summary{cursor:pointer;color:var(--navy);font-weight:600}
+  @media(min-width:801px){#about .intro-grid{grid-template-columns:minmax(0,1fr) 300px;gap:clamp(3rem,7vw,6rem);align-items:center}#about .intro-player{width:300px;justify-self:end}}
+  #about .intro-copy h2{max-width:24ch}#about .intro-copy>p{max-width:58ch}
+  @media(max-width:900px){.ninety{border-top:0;padding-top:0}}
+  .approach-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2.5rem,5vw,4.5rem);align-items:center}
+  .approach2 .feat-text h2{color:var(--cream);margin-bottom:1rem}
+  .approach-lead{color:rgba(245,239,225,.74);font-size:1.02rem;line-height:1.65;margin:0 0 .9rem;max-width:52ch}
+  @media(max-width:900px){.approach-grid{grid-template-columns:1fr;gap:2rem}}
+  .hero-actions-row{gap:1rem 1.4rem}
+  .hero-or{color:rgba(245,239,225,.55);font-size:.95rem;font-style:italic;font-family:var(--display);font-size:1.15rem}
+  .hero-check{margin:1.4rem 0 0;font-size:.95rem;color:rgba(245,239,225,.6);position:relative;z-index:1}
+  .hero-check a{color:var(--cream);border-bottom:1px solid rgba(201,161,74,.6);padding-bottom:1px}
+  .hero-check a{display:inline}
+  @media(max-width:900px){.hero .hero-grid{grid-template-columns:1fr}.hero-photo{max-width:520px}}
+  .hero-links{display:flex;align-items:center;gap:1rem}</style>
 <link rel="apple-touch-icon" sizes="180x180" href="/images/icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
@@ -1510,8 +1617,8 @@
     </a>
     <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
       <a href="#approach">My approach</a>
-      <a href="#story">A real result</a>
-      <a href="#about">About me</a>
+      <a href="/ohlson-before-after">A real result</a>
+      <a href="/about">About me</a>
       <a href="/tools.html">Beyond the site</a>
       <a href="#invite">Let's talk</a>
     </nav>
@@ -1525,7 +1632,7 @@
   Netlify > Forms > tell-your-story. The audio arrives as a link in the notification
   email, not as an attachment.
 -->
-<form name="tell-your-story" method="post" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" hidden>
+<form enctype='multipart/form-data' hidden method='post' name='tell-your-story'>
   
   <input type="hidden" name="form-name" value="tell-your-story">
   <input name="source_form" value="tell-your-story" type="hidden">
@@ -1547,240 +1654,93 @@
       <div>
         <span class="eyebrow light">Owner-led businesses &middot; Palm Coast &middot; St. Augustine &middot; North Florida</span>
         <h1 class="hq-set"><span class="hq is-on"><span>Ask yourself.</span> Could your business run for a week <em>without you?</em></span><span class="hq" aria-hidden="true"><span>You hired help.</span> So why does every inquiry and quote still <em>wait on you?</em></span></h1>
-        <p class="hero-positioning">I sit down with you, find where the work gets stuck, and build the tools that carry it.</p>
+        <p class="hero-positioning">I help business owners figure out what&rsquo;s slowing their business down and find better ways to run it. Sometimes that&rsquo;s a better website. Sometimes it&rsquo;s a tool or a system that makes the everyday work easier.</p>
       <div class="hero-actions hero-actions-left hero-actions-row hero-actions-in">
           <a class="button" href="https://calendly.com/robertszigeti/owners-behind-it" target="_blank" rel="noopener">Book a sit-down</a>
           <div class="hero-links">
+            <span class="hero-or">or</span>
             <a class="hero-step" href="#tell-me">Tell me your story</a>
-            <a class="hero-step" href="/check-your-website">Free website check</a>
-            <button class="qa-hero-link" type="button" data-qa-open>Quick answer</button>
           </div>
         </div>
+        <p class="hero-check">Curious how your website is doing now? <a href="/check-your-website">Run the free website check</a></p>
       </div>
-      <div class="hero-side walk" id="walk" aria-live="polite">
-        <span class="label" id="walk-label">Follow one inquiry &middot; 1 of 5</span>
-        <div class="walk-track" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-        <p class="walk-q" id="walk-q"></p>
-        <ol class="walk-opts" id="walk-opts"></ol>
-        <div class="walk-result" id="walk-result" hidden></div>
-        <button class="walk-back" type="button" id="walk-back" hidden>Back</button>
-      </div>
-    </div>
-  </section>
-  <section class="feat cream" id="meet-robert" aria-labelledby="intro-title">
-    <div class="shell intro-grid">
-      <div class="intro-copy">
-        <span class="eyebrow">Meet the person behind Owners Behind It</span>
-        <h2 id="intro-title">It starts with understanding your business.</h2>
-        <p>I&rsquo;m Robert. I build websites around the story, strengths and people behind a business, and custom tools around the problems that take up your day.</p>
-        <p>In this short introduction, I explain why we begin with a conversation and how what I learn shapes what we build together.</p>
-        <p class="intro-question">If you could make one part of your business easier, what would it be?</p>
-        <a class="button" href="#tell-me">Tell me about your business</a>
-        <details class="intro-transcript">
-          <summary>Read the video transcript</summary>
-          <p>When someone lands on your website, do they understand why they should choose you?</p>
-          <p>I&rsquo;m Robert, the person behind Owners Behind It.</p>
-          <p>Your website might be someone&rsquo;s first introduction to your business. They need to understand what you do, who is behind the business, and what makes you the right fit for them.</p>
-          <p>That&rsquo;s why, before I build the website about your business, I want to sit down with you. I would love to know how you started, why this work matters to you, and of course how the customer appreciates your business.</p>
-          <p>That conversation helps me to bring out what makes your business yours, so your website gives people a reason to trust you and take the next step.</p>
-          <p>I bring the same curiosity to how your business works every day. What are you struggling with? What is taking your time? And where does the work get stuck?</p>
-          <p>Once we understand the problem, we can build a custom tool around it. Whether it&rsquo;s simplifying the process, saving your time, or making it easier for you and your customer, then we test it together and see if it actually helps.</p>
-          <p>So let me ask you: if you could make one part of your business easier, what would that be?</p>
-        </details>
-      </div>
-      <figure class="intro-player">
-        <video controls playsinline preload="none" poster="/images/owners-behind-it-introduction-poster.jpg" width="1080" height="1920" aria-label="Robert introduces Owners Behind It, website discovery, and custom business tools">
-          <source src="/videos/owners-behind-it-introduction.mp4" type="video/mp4">
-          Your browser does not support this video. <a href="/videos/owners-behind-it-introduction.mp4">Watch Robert&rsquo;s introduction</a>.
-        </video>
-        <figcaption>Watch Robert&rsquo;s introduction &middot; 1 min 18 sec<br>Music: &ldquo;Sanctuary&rdquo; by Torus on <a href="https://uppbeat.io/c/torus" target="_blank" rel="noopener">Uppbeat</a>.</figcaption>
+      <figure class="hero-photo">
+        <img src="/images/ob-hero-session.jpg" width="1280" height="1600" alt="Robert sitting down with Paola Ohlson in her studio, the camera recording">
       </figure>
     </div>
   </section>
-  <section class="feat paper" id="interview" aria-labelledby="interview-title">
-    <div class="shell feat-grid">
-      <div class="feat-text">
-        <span class="eyebrow">Before anything is built</span>
-        <h2 id="interview-title">The work begins by listening.</h2>
-        <p class="feat-lead">Anne had more than 30 years of businesses and ideas. Her website had to begin with questions, not a template.</p>
-        <ul class="dots">
-            <li>&ldquo;I have generally been far better at promoting other people&rsquo;s businesses than explaining what I have built myself.&rdquo;</li>
-            <li>&ldquo;I&rsquo;ve built out of other people&rsquo;s problems all the time.&rdquo;</li>
-            <li>&ldquo;Visibility is worth edging on the line of boldness.&rdquo;</li>
-        </ul>
-        <p class="feat-cite">Anne McNamara</p>
-      </div>
-      <figure class="slot portrait"><img src="/images/anne-mcnamara-home.jpg" width="860" height="1290" loading="lazy" alt="Anne McNamara, photographed at home in St. Augustine"><figcaption>Anne McNamara, St. Augustine.</figcaption></figure>
-    </div>
-  </section>
-  <section class="method" id="approach" aria-labelledby="method-title">
+  <section class="feat cream whatido" id="what" aria-labelledby="what-title">
     <div class="shell">
-      <div class="method-head">
+      <div class="what-head">
         <div>
-          <span class="eyebrow light">The Business Behind the Business Process</span>
-          <h2 id="method-title">The build begins with discovery, not a template.</h2>
+          <span class="eyebrow">How I start</span>
+          <h2 id="what-title">We sit down, and you walk me through how your business actually works.</h2>
         </div>
-        <p class="method-intro">A complete custom build, handled through four connected stages.</p>
       </div>
-
-      <div class="method-grid">
-        <article class="method-card">
-          <span class="number">01</span>
-          <h3>I uncover the business behind the business.</h3>
-          <p>We talk about why you started and what customers remember. I listen for what has become ordinary to you.</p>
+      <div class="what-grid">
+        <article class="what-card">
+          <figure class="what-shot"><img src="/images/ohlson-home-new.webp" width="820" height="512" loading="lazy" alt="Ohlson Photography homepage after the rebuild"></figure>
+          <h3>Do people know you before they call?</h3>
+          <p>A website that shows what your business is really about, so customers reach out already knowing you. Paola, ninety days after launch: &ldquo;Once they reach out, it&rsquo;s because they&rsquo;ve done their work.&rdquo;</p>
+          <p class="card-link"><a href="#approach">How I work &rarr;</a></p>
         </article>
-        <article class="method-card">
-          <span class="number">02</span>
-          <h3>I shape the story and build what helps.</h3>
-          <p>Words, photos and pages that sound like the business you built, and the tools that carry the work you repeat every week.</p>
+        <article class="what-card">
+          <figure class="what-shot"><img src="/images/ohlson-tool-1.webp" width="720" height="1488" loading="lazy" alt="Paola Ohlson's pocket card on her phone"></figure>
+          <h3>What do you still do by hand every week?</h3>
+          <p>A card in your pocket, follow-up that goes out on its own, the spreadsheet only you know how to use. Built around how you already work.</p>
+          <p class="card-link"><a href="/tools.html">Beyond the site &rarr;</a></p>
         </article>
-        <article class="method-card">
-          <span class="number">03</span>
-          <h3>I make it ready to be found.</h3>
-          <p>Search-ready pages and your Google profile set up, so the right people find you.</p>
-        </article>
-        <article class="method-card">
-          <span class="number">04</span>
-          <h3>We look at what changed.</h3>
-          <p>Once it has been live long enough to tell, usually around ninety days, we sit down again: who is reaching out, what they already know when they call, and what still waits on you.</p>
+        <article class="what-card">
+          <figure class="what-shot"><img src="/images/ohlson-search-console-dec.jpg" width="1200" height="441" loading="lazy" alt="Google Search Console for Ohlson Photography showing her appearances in Google over three months"></figure>
+          <h3>Can customers find you on Google?</h3>
+          <p>Search-ready pages and your Google profile set up and kept current. Paola&rsquo;s site: 4,260 appearances in Google in three months.</p>
+          <p class="card-link"><a href="/not-showing-up-on-google">Getting found &rarr;</a></p>
         </article>
       </div>
-
-      <p class="method-more"><a class="text-link" href="/not-showing-up-on-google">Why isn't my business showing up on Google?</a></p>
     </div>
   </section>
-  <section class="feat cream" id="recognition" aria-labelledby="recognition-title">
-    <div class="shell feat-grid">
+  <section class="method approach2" id="approach" aria-labelledby="method-title">
+    <div class="shell approach-grid">
       <div class="feat-text">
-        <span class="eyebrow">The moment owners start looking</span>
-        <h2 id="recognition-title">The business changed. The website did not.</h2>
-        <p class="feat-lead">Most owners are not starting from zero. Their website just stopped keeping up.</p>
-        <ul class="dots">
-            <li><strong>The website you outgrew.</strong> Built before the business became what it is today.</li>
-            <li><strong>The DIY site that stalled.</strong> The template keeps making it generic.</li>
-            <li><strong>The value strangers can&rsquo;t see.</strong> Referrals explain why you&rsquo;re worth choosing. Your website should too.</li>
-            <li><strong>The part that never got updated.</strong> New people, new tools. The website stayed the same.</li>
-        </ul>
-        <p class="feat-link"><a href="/website-redesign-palm-coast">Website redesign in Palm Coast &rarr;</a></p>
+        <span class="eyebrow light">My approach</span>
+        <h2 id="method-title">The build begins with discovery, not a template.</h2>
+        <p class="approach-lead">We talk about why you started and what customers remember. Then I shape the story, build the tools that carry the work you repeat every week, and make it ready to be found on Google.</p>
+        <p class="approach-lead">Once it has been live long enough to tell, usually around ninety days, we sit down again to look at what changed. With Paola, that was three months after launch: proposal clients now pick a package on the phone, with her website open.</p>
       </div>
-      <figure class="slot land"><img src="/images/ohlson-blog-stories.jpg" width="900" height="707" loading="lazy" alt="Ohlson Photography blog: stories, weddings and guides, with real couples Paola photographed"><figcaption>Paola&rsquo;s blog: real couples and their stories, now on her own site.</figcaption></figure>
-    </div>
-  </section>
-  <section class="feat paper" id="story" aria-labelledby="story-title">
-    <div class="shell feat-grid">
-      <div class="feat-text">
-        <span class="eyebrow">A real result</span>
-        <h2 id="story-title">One small question found the heart of a 17-year business.</h2>
-        <p class="feat-lead">Her clients loved her and her reviews were exceptional, but she was still undercharging.</p>
-        <ul class="dots">
-            <li><strong>What I asked:</strong> &ldquo;You hand the couple a few Polaroids at the end of the night. When did that start?&rdquo;</li>
-            <li><strong>What she said:</strong> &ldquo;They can take the Polaroids with them that night, and wake up the next morning and go, wow. This really happened.&rdquo;</li>
-            <li><strong>What I found:</strong> Her reviews kept calling her affordable. Seventeen years of work, and that was the compliment.</li>
-        </ul>
-      </div>
-      <figure class="slot portrait"><img src="/images/ohlson-polaroids.jpg" width="700" height="1049" loading="lazy" alt="The Polaroid prints Paola hands couples at the end of the wedding night"><figcaption>The Polaroids, now on her site as &ldquo;Something real to hold.&rdquo; <a href="/ohlson-before-after">See the full before and after.</a></figcaption></figure>
-    </div>
-  </section>
-<section class="feat" id="ninety-days" aria-label="Ninety days later" style="background:var(--navy);color:var(--cream)">
-<style>#ninety-days .dots li{color:rgba(245,239,225,.86)}#ninety-days .dots strong{color:var(--cream)}#ninety-days figcaption{position:absolute;left:0;right:0;top:100%;margin-top:12px;color:rgba(245,239,225,.6)}#ninety-days figcaption a{color:var(--cream);font-weight:600}@media(max-width:820px){#ninety-days figcaption{position:static}}</style>
-    <div class="shell feat-grid" style="align-items:center">
-      <div class="feat-text">
-        <span class="eyebrow light">Ninety days later</span>
-        <h2 style="color:var(--cream)">We sat down again to hear how the site is working for her.</h2>
-        <p class="feat-lead" style="color:rgba(245,239,225,.68)">Three months after launch, I went back to Paola&rsquo;s studio with the question we started with: what has changed?</p>
-        <ul class="dots">
-          <li><strong>What she noticed first:</strong> couples arrive already knowing her packages and prices. &ldquo;Once they reach out, it&rsquo;s because they&rsquo;ve done their work.&rdquo;</li>
-          <li><strong>What changed in her bookings:</strong> proposal clients pick a package on the phone, with her website open.</li>
-          <li><strong>What is still early:</strong> Google and AI take time, and she knew that going in. &ldquo;I think it&rsquo;s still early.&rdquo;</li>
-        </ul>
-      </div>
-      <figure class="slot land" style="position:relative">
-        <video controls playsinline preload="none" poster="/images/paola-ohlson-90-day-poster.jpg" width="1280" height="720" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:6px;box-shadow:0 14px 32px rgba(10,22,40,.14);background:#101c2b" aria-label="Paola Ohlson talks about her website 90 days after launch">
+      <figure class="ninety-video">
+        <video controls playsinline preload="none" poster="/images/paola-ohlson-90-day-poster.jpg" width="1280" height="720" aria-label="Paola Ohlson talks about her website 90 days after launch">
           <source src="/videos/paola-ohlson-website-preview.mp4" type="video/mp4">
-          Your browser does not support this video. <a href="/videos/paola-ohlson-website-preview.mp4">Watch it here.</a>
         </video>
-        <figcaption>We laughed a lot more than we planned. <a href="https://youtu.be/yFUhMtXFEuE" target="_blank" rel="noopener">Watch the full conversation.</a></figcaption>
+        <figcaption>Ninety days later with Paola. <a href="https://youtu.be/yFUhMtXFEuE" target="_blank" rel="noopener">Watch the full conversation.</a></figcaption>
       </figure>
     </div>
-</section>
-  <section class="feat cream" id="about" aria-labelledby="about-title">
-    <div class="shell feat-grid">
-      <div class="feat-text">
-        <span class="eyebrow">Why I work this way</span>
-        <h2 id="about-title">I came to websites through real estate, but the work was always about people.</h2>
-        <p class="feat-lead">I love remodeling homes, but I was always more interested in the people.</p>
-        <ul class="dots">
-            <li><strong>People talk to me differently.</strong> Things come out they hadn&rsquo;t planned on saying. It took me a long time to realize that was my passion.</li>
-            <li><strong>Trust is the part websites skip.</strong> If I&rsquo;ve never met you, how do I believe what your website says?</li>
-            <li><strong>So I start with a conversation.</strong> I keep asking until we find what you stopped noticing years ago.</li>
-        </ul>
-        <p class="feat-link">I still buy and sell houses. That side lives at <a href="https://therobertszigeti.com">therobertszigeti.com</a>.</p>
-        <p class="roles">Husband &middot; Dad &middot; Pilot &middot; Investor &middot; Problem Solver</p>
-      </div>
-      <figure class="slot portrait about-portrait-slot"><img src="/images/robert-portrait.jpg" width="1067" height="1600" loading="lazy" alt="Robert T. Szigeti"><figcaption><span class="signature-mark portrait-signature" role="img" aria-label="Robert T. Szigeti signature"></span>The person behind this business</figcaption></figure>
-    </div>
   </section>
-  <section class="feat paper" id="runs" aria-labelledby="runs-title">
+  <section class="feat paper" id="missed" aria-labelledby="missed-title">
     <div class="shell feat-grid">
       <div class="feat-text">
-        <span class="eyebrow">When the website is not the thing</span>
-        <h2 id="runs-title">Sometimes I don&rsquo;t even build websites.</h2>
-        <p class="feat-lead">What is the one thing you struggle with every day?</p>
-        <ul class="dots">
-            <li>The spreadsheet only you know how to use.</li>
-            <li>The invoice that still has not gone out.</li>
-            <li>The numbers you can only run at your desk.</li>
-            <li>The paperwork that has been a mess for ten years.</li>
-        </ul>
-        <p class="feat-link"><a href="/tools.html">Beyond the site &rarr;</a></p>
-      </div>
-      <figure class="slot phoneshot"><img src="/images/ohlson-pocket-finally-seen.jpg" width="780" height="1270" loading="lazy" alt="Paola Ohlson pocket page: The love you poured into it, finally seen. Brand, headshot and commercial photographer"><figcaption>Paola&rsquo;s pocket: a one-page card on her phone, in her own brand.</figcaption></figure>
-    </div>
-  </section>
-  <section class="feat cream" id="aftercare" aria-labelledby="aftercare-title">
-    <div class="shell feat-grid">
-      <div class="feat-text">
-        <span class="eyebrow">After it is live</span>
-        <h2 id="aftercare-title">Most sites quietly stop being true about a year after launch.</h2>
-        <p class="feat-lead">New prices. A new person. The award that came in last month.</p>
-        <ul class="dots">
-            <li><strong>You text me what changed.</strong> It&rsquo;s done that day.</li>
-            <li><strong>Your Google profile stays alive.</strong> We work out what you need in the same conversation as the build.</li>
-            <li><strong>You own all of it.</strong> Domain, site and Google profile are in your name from day one. Plans from $99 a month.</li>
-        </ul>
-      </div>
-      <figure class="slot land"><img src="/images/ohlson-search-console.jpg" width="900" height="564" loading="lazy" alt="Google Search Console for Ohlson Photography showing 3,310 appearances in Google over three months"><figcaption>Paola&rsquo;s site, kept up after launch: 3,310 appearances in Google in three months.</figcaption></figure>
-    </div>
-  </section>
-  <section class="feat paper" id="automation" aria-labelledby="automation-title">
-    <div class="shell feat-grid">
-      <div class="feat-text">
-        <span class="eyebrow">When everything waits on you</span>
-        <h2 id="automation-title">Have you thought about automating the work you repeat every week?</h2>
-        <p class="feat-lead">Could your business run for a week without you?</p>
+        <span class="eyebrow">When you can&rsquo;t pick up</span>
+        <h2 id="missed-title">A customer calls while you&rsquo;re busy with another one. Who picks up?</h2>
+        <p class="feat-lead">On Paola&rsquo;s site, nobody has to. Customers tap Tell Me and leave a voice message, and it lands with her.</p>
         <ul class="dots">
             <li><strong>Every inquiry is caught.</strong> Calls, forms and voice messages land in one place, sorted by what is urgent.</li>
             <li><strong>Follow-up goes out on its own.</strong> After the call, the quote and the finished job.</li>
             <li><strong>Reviews get asked for.</strong> Right when the customer is happiest.</li>
-            <li><strong>Booking runs itself.</strong> Online, with reminders.</li>
-            <li><strong>Questions get answered, any hour.</strong> From your own site, in plain words. <button class="qa-inline" type="button" data-qa-open>Try the one on this page.</button></li>
         </ul>
+        <p class="feat-link"><a href="/ohlson-before-after">See what I built for Paola &rarr;</a></p>
       </div>
-      <figure class="slot phoneshot"><img src="/images/ohlson-tellme-business.webp" width="780" height="1502" loading="lazy" alt="Ohlson Photography Tell Me button: customers leave a voice message instead of filling out a form"><figcaption>Paola&rsquo;s Tell Me: customers talk instead of typing, and it lands with her.</figcaption></figure>
+      <figure class="slot phoneshot"><img src="/images/ohlson-tellme-business.webp" width="780" height="1496" loading="lazy" alt="Ohlson Photography Tell Me button: customers leave a voice message instead of filling out a form"><figcaption>Paola&rsquo;s Tell Me: customers talk instead of typing, and it lands with her.</figcaption></figure>
     </div>
   </section>
-  <section class="close" id="invite" aria-labelledby="invite-title">
-    <div class="shell">
-      <span class="eyebrow light">The invitation</span>
-      <h2 id="invite-title">Let&rsquo;s find out what&rsquo;s been hiding in plain sight inside your business.</h2>
-      <p>Start with a short conversation about your project, how I work and whether we&rsquo;re a good fit. Custom websites begin at $3,000, or a two-page Starting Point from $1,500.</p>
-      <div class="close-choices">
-        <div class="choice"><a class="button" href="https://calendly.com/robertszigeti/owners-behind-it" target="_blank" rel="noopener">Book a sit-down</a><p><strong>Running your business already?</strong> Start with a conversation. No clock and nothing to pay. Two days later you get one page from me: what I heard, what I&rsquo;d build and what it costs.</p></div>
-        <div class="choice"><a class="button ghost" href="/owner-session">The Owner Session, $347</a><p><strong>Just starting, or not sure of the direction?</strong> Ninety minutes, recorded, and a written plan within three days: what makes your work yours, the stories worth telling, a first line for your homepage and an honest next step. It&rsquo;s yours to keep, and the $347 comes off a build within 30 days.</p></div>
-      </div>
+  <section class="invite2 invite-bg" id="invite" aria-labelledby="invite-title">
+    <div class="shell invite2-grid">
+      <div class="invite2-text">
+        <span class="eyebrow light">The invitation</span>
+        <h2 id="invite-title">Let&rsquo;s find out what&rsquo;s been hiding in plain sight inside your business.</h2>
+        <p>Start with a short conversation about your project, how I work and whether we&rsquo;re a good fit. Custom websites begin at $3,000, or a two-page Starting Point from $1,500.</p>
+        <a class="button" href="https://calendly.com/robertszigeti/owners-behind-it" target="_blank" rel="noopener">Book a sit-down</a>
+        <p class="tm-or2">Rather talk than book? Tell me your story.</p>
       <div class="tm" id="tell-me">
-        <p class="tm-or">Rather talk than book? Tell me your story.</p>
-<p class="tm-name">Tell Me<sup>&trade;</sup></p>
+        <p class="tm-name">Tell Me<sup>&trade;</sup></p>
         <div class="stage on" id="sd-idle">
           <button class="mic-btn" id="sd-record" type="button" aria-label="Start recording">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1831,6 +1791,7 @@
 
         <p class="stepdown-msg" id="sd-msg" role="status" aria-live="polite"></p>
         <p class="fineprint">What you send comes to me and no one else. It is never posted, shared, or used anywhere.</p>
+      </div>
       </div>
     </div>
   </section>
@@ -2067,7 +2028,7 @@
 b.addEventListener('click',function(){var o=h.classList.toggle('menu-open');b.setAttribute('aria-expanded',o?'true':'false');b.querySelector('.lbl').textContent=o?'Close':'Menu';});
 h.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('menu-open');b.setAttribute('aria-expanded','false');b.querySelector('.lbl').textContent='Menu';});});})();
 </script>
-<form name="quick-answers" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="source_form"><input name="submission_id"><input name="submitted_at"><input name="question"><input name="result"><input name="page"><input name="bot-field"></form>
+<form hidden method='post' name='quick-answers'><input type='hidden' name='form-name' value='quick-answers' /><input name="source_form"><input name="submission_id"><input name="submitted_at"><input name="question"><input name="result"><input name="page"><input name="bot-field"></form>
 
 <button class="qa-pill" type="button" id="qa-pill" data-qa-open aria-label="Open quick answers">Need a quick answer?</button>
 <div class="qa-scrim" id="qa-scrim"></div>
