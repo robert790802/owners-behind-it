@@ -1231,7 +1231,22 @@
   .site-footer summary,.site-footer .fq-l{color:#8f6e29!important}
 #tell-me .type-link{background:none;border:0;color:var(--gold-light,#d4b15c);cursor:pointer;display:block;font:inherit;font-size:.92rem;margin:.9rem auto 0;padding:.2rem 0;text-decoration:underline;text-decoration-color:rgba(201,161,74,.6);text-underline-offset:4px}
 #tell-me .type-link:hover{color:var(--cream,#f5efe1)}
-#tell-me textarea.field{resize:vertical;min-height:7rem;font:inherit}</style>
+#tell-me textarea.field{resize:vertical;min-height:7rem;font:inherit}
+  /* 3 Dec: compact close, same as the homepage invitation */
+  .close{padding:clamp(3rem,6vh,4rem) 0!important}
+  .close h2{font-family:"Cormorant Garamond",Georgia,serif!important;font-weight:500!important;font-size:clamp(2rem,3vw,2.6rem)!important;line-height:1.15!important;letter-spacing:0!important;max-width:760px!important;margin-left:auto!important;margin-right:auto!important}
+  .close .close-actions{display:flex!important;flex-direction:row!important;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:1.3rem}
+  .close .close-actions .button{width:auto!important;margin-top:0!important}
+  .close .tm{margin:1.6rem auto 0!important;padding-top:0!important;border-top:0!important;max-width:560px!important}
+  .close .tm-name{display:none!important}
+  .close .tm-or{margin:0 0 .6rem!important;color:var(--cream,#f5efe1)!important}
+  .close .stage.on#sd-idle{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap}
+  .close .mic-btn{width:64px!important;height:64px!important}
+  .close .mic-btn svg{width:24px!important;height:24px!important}
+  .close .mic-label{margin:0!important}
+  .close #tell-me .type-link{margin:0!important}
+  .close .fineprint{font-size:.75rem!important;margin-top:.8rem!important}
+  @media(max-width:600px){.close .close-actions{flex-direction:column!important;align-items:stretch}.close .close-actions .button{width:100%!important;justify-content:center}}</style>
 <style>
   /* Mobile menu: shows every tab on phones */
   .nav-menu{display:none}
@@ -1406,10 +1421,7 @@
       <span class="eyebrow light">The invitation</span>
       <h2 id="talk-title">Let&rsquo;s sit down. We&rsquo;ll figure out the next step together.</h2>
       <p>Start with a short conversation about your project and whether we&rsquo;re a good fit. Custom websites from $3,000, a two-page Starting Point from $1,500, and care after launch from $99 a month.</p>
-      <div class="close-choices">
-        <div class="choice"><a class="button" href="https://calendly.com/robertszigeti/owners-behind-it" target="_blank" rel="noopener">Book a sit-down</a><p><strong>Running your business already?</strong> Start with a conversation. No clock and nothing to pay. Two days later you get one page from me: what I heard, what I&rsquo;d build and what it costs.</p></div>
-        <div class="choice"><a class="button ghost" href="/owner-session">The Owner Session, $347</a><p><strong>Just starting, or not sure of the direction?</strong> Ninety minutes, recorded, and a written plan within three days: what makes your work yours, the stories worth telling, a first line for your homepage and an honest next step. It&rsquo;s yours to keep, and the $347 comes off a build within 30 days.</p></div>
-      </div>
+      <div class="close-actions"><a class="button" href="https://calendly.com/robertszigeti/owners-behind-it" target="_blank" rel="noopener">Book a sit-down</a><a class="button ghost" href="/owner-session">The Owner Session, $347</a></div>
       <div class="tm" id="tell-me">
         <p class="tm-or">Rather talk than book? Tell me your story.</p>
 <p class="tm-name">Tell Me<sup>&trade;</sup></p>
