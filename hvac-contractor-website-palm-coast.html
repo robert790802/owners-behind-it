@@ -1240,7 +1240,10 @@
   .site-footer{background:var(--cream,#f4eddf)!important;color:var(--ink,#1a2233)!important;border-top:1px solid var(--line,rgba(10,22,40,.12))!important}
   .site-footer a{color:var(--gold-ink,#8f6e29)!important}
   .site-footer small,.site-footer p{color:var(--ink,#1a2233)!important;opacity:.8}
-  .site-footer summary,.site-footer .fq-l{color:#8f6e29!important}</style>
+  .site-footer summary,.site-footer .fq-l{color:#8f6e29!important}
+#tell-me .type-link{background:none;border:0;color:var(--gold-light,#d4b15c);cursor:pointer;display:block;font:inherit;font-size:.92rem;margin:.9rem auto 0;padding:.2rem 0;text-decoration:underline;text-decoration-color:rgba(201,161,74,.6);text-underline-offset:4px}
+#tell-me .type-link:hover{color:var(--cream,#f5efe1)}
+#tell-me textarea.field{resize:vertical;min-height:7rem;font:inherit}</style>
 <style>
   /* Mobile menu: shows every tab on phones */
   .nav-menu{display:none}
@@ -1412,6 +1415,17 @@
             </svg>
           </button>
           <p class="mic-label">Tap to start talking</p>
+          <button class="type-link" id="sd-type-open" type="button">Rather type it? Write it here</button>
+        </div>
+
+        <div class="stage" id="sd-type">
+          <textarea class="field" id="sd-text" rows="5" placeholder="Tell me about your business. What you do, who it&rsquo;s for, what&rsquo;s on your mind."></textarea>
+          <input class="field" type="text" id="sd-tname" placeholder="Your first name" autocomplete="given-name">
+          <input class="field" type="text" id="sd-tcontact" placeholder="Best phone or email to reach you" autocomplete="tel">
+          <div class="stepdown-actions">
+            <button class="btn-ghost" id="sd-talk" type="button">Talk instead</button>
+            <button class="btn-gold" id="sd-tsend" type="button">Send it to Robert</button>
+          </div>
         </div>
 
         <div class="stage" id="sd-rec">
@@ -1440,7 +1454,7 @@
         </div>
 
         <p class="stepdown-msg" id="sd-msg" role="status" aria-live="polite"></p>
-        <p class="fineprint">Your recording comes to me and no one else. It is never posted, shared, or used anywhere.</p>
+        <p class="fineprint">What you send comes to me and no one else. It is never posted, shared, or used anywhere.</p>
       </div>
     </div>
   </section>
@@ -1621,6 +1635,41 @@
 (function(){var h=document.querySelector('.site-header'),b=document.querySelector('.nav-menu');if(!h||!b)return;
 b.addEventListener('click',function(){var o=h.classList.toggle('menu-open');b.setAttribute('aria-expanded',o?'true':'false');b.querySelector('.lbl').textContent=o?'Close':'Menu';});
 h.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('menu-open');b.setAttribute('aria-expanded','false');b.querySelector('.lbl').textContent='Menu';});});})();
+</script>
+<script>
+/* Typed Tell Me: same tell-your-story form as the recorder, with a message field and no audio. */
+(function(){
+  function $(i){return document.getElementById(i)}
+  if(!$('sd-type-open'))return;
+  function go(id){document.querySelectorAll('#tell-me .stage').forEach(function(x){x.classList.toggle('on',x.id===id)});}
+  function say(t){$('sd-msg').textContent=t;}
+  $('sd-type-open').addEventListener('click',function(){say('');go('sd-type');setTimeout(function(){$('sd-text').focus()},30)});
+  $('sd-talk').addEventListener('click',function(){say('');go('sd-idle')});
+  $('sd-tsend').addEventListener('click',function(){
+    var msg=$('sd-text').value.trim(),name=$('sd-tname').value.trim(),contact=$('sd-tcontact').value.trim();
+    if(!msg){say('Add a few words about your business.');return;}
+    if(!contact){say('Add a phone or email so I can get back to you.');return;}
+    var btn=this;btn.disabled=true;$('sd-talk').disabled=true;say('Sending...');
+    var fd=new FormData();
+    fd.append('form-name','tell-your-story');
+    fd.append('name',name);
+    fd.append('contact',contact);
+    fd.append('message',msg);
+    fd.append('duration','typed');
+    fd.append('source','ownersbehindit.com hvac-contractor-website-palm-coast, typed');
+    fd.append('page','ownersbehindit.com hvac-contractor-website-palm-coast');
+    fetch('/',{method:'POST',body:fd}).then(function(r){
+      if(!r.ok)throw new Error('bad status');
+      say('');
+      document.querySelector('#sd-done .stepdown-sent').textContent='Got it. I\u2019ll read it today.';
+      document.querySelector('#sd-done .stepdown-lead').textContent='Thanks for telling me about it. I\u2019ll read every word and get back to you myself.';
+      go('sd-done');
+    }).catch(function(){
+      say('That did not go through. Check your connection and tap Send again.');
+      btn.disabled=false;$('sd-talk').disabled=false;
+    });
+  });
+})();
 </script>
 </body>
 </html>
