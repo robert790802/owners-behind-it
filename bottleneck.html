@@ -1251,7 +1251,11 @@
   .hero .hero-grid{align-items:start}
   .walk{align-self:start;min-height:0;margin-top:2.6rem}
   @media(max-width:900px){.walk{min-height:0;margin-top:.5rem}}
-</style>
+
+  @media(min-width:901px){
+    .site-header .nav{display:flex;align-items:center;gap:clamp(2.5rem,6vw,5rem)}
+    .site-header .nav-links{flex:1;margin-left:0!important;justify-content:space-between;gap:1rem}
+  }</style>
 <link rel="apple-touch-icon" sizes="180x180" href="/images/icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
@@ -1303,8 +1307,8 @@
     </a>
     <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
       <a href="/#approach">My approach</a>
-      <a href="/#story">A real result</a>
-      <a href="/#about">About me</a>
+      <a href="/ohlson-before-after">A real result</a>
+      <a href="/about">About me</a>
       <a href="/tools.html">Beyond the site</a>
       <a href="/#invite">Let's talk</a>
     </nav>

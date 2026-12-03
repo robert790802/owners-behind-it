@@ -1210,7 +1210,11 @@
   .close .choice p{margin:12px 2px 0;font-size:.9rem;line-height:1.55;color:var(--lavender)}
   .close .choice p strong{color:var(--cream);font-weight:600}
   @media(max-width:700px){.close-choices{grid-template-columns:1fr;gap:22px}}
-</style>
+
+  @media(min-width:901px){
+    .site-header .nav{display:flex;align-items:center;gap:clamp(2.5rem,6vw,5rem)}
+    .site-header .nav-links{flex:1;margin-left:0!important;justify-content:space-between;gap:1rem}
+  }</style>
 <style>
   /* Mobile menu: shows every tab on phones */
   .nav-menu{display:none}
@@ -1235,8 +1239,8 @@
     </a>
     <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
       <a href="/#approach">My approach</a>
-      <a href="/#story">A real result</a>
-      <a href="/#about">About me</a>
+      <a href="/ohlson-before-after">A real result</a>
+      <a href="/about">About me</a>
       <a href="/tools.html">Beyond the site</a>
       <a href="#lets-talk">Let's talk</a>
     </nav>

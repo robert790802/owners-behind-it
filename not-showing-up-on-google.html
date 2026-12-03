@@ -489,7 +489,11 @@
   .method-card p{grid-column:2;color:rgba(245,239,225,.7);font-size:.98rem;line-height:1.6;margin:0}
   @media(max-width:700px){.method-head{flex-direction:column;align-items:start;gap:1rem}
     .method-grid.eight{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}}
-</style>
+
+  @media(min-width:901px){
+    .site-header .nav{display:flex;align-items:center;gap:clamp(2.5rem,6vw,5rem)}
+    .site-header .nav-links{flex:1;margin-left:0!important;justify-content:space-between;gap:1rem}
+  }</style>
 <style>
   /* Mobile menu: shows every tab on phones */
   .nav-menu{display:none}
@@ -514,8 +518,8 @@
     </a>
     <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
       <a href="/#approach">My approach</a>
-      <a href="/#story">A real result</a>
-      <a href="/#about">About me</a>
+      <a href="/ohlson-before-after">A real result</a>
+      <a href="/about">About me</a>
       <a href="/tools.html">Beyond the site</a>
       <a href="/#invite">Let's talk</a>
     </nav>

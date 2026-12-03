@@ -1231,7 +1231,11 @@
   .formshot .fs-chip.on{background:var(--navy);border-color:var(--navy);color:var(--cream)}
   .formshot .fs-btn{display:block;text-align:center;background:var(--gold);color:var(--navy);font-weight:600;font-size:.82rem;border-radius:6px;padding:9px 0;margin-top:.2rem}
   .slot.ba-stack{display:grid;gap:12px;width:100%;max-width:280px}.ba-stack img{width:100%;height:auto;display:block;border-radius:6px}
-  </style>
+  
+  @media(min-width:901px){
+    .site-header .nav{display:flex;align-items:center;gap:clamp(2.5rem,6vw,5rem)}
+    .site-header .nav-links{flex:1;margin-left:0!important;justify-content:space-between;gap:1rem}
+  }</style>
 <style>
   /* Mobile menu: shows every tab on phones */
   .nav-menu{display:none}
@@ -1257,7 +1261,7 @@
     <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
       <a href="#process">My approach</a>
       <a href="#real-work">A real result</a>
-      <a href="/#about">About me</a>
+      <a href="/about">About me</a>
       <a href="/tools.html">Beyond the site</a>
       <a href="#lets-talk">Let's talk</a>
     </nav>
