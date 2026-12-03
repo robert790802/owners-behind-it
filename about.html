@@ -1399,7 +1399,11 @@
   .about-hero .hero-grid{grid-template-columns:minmax(0,1fr) 240px!important;align-items:center!important}
   .about-hero .about-portrait-slot{max-width:240px!important}
   .about-story-text p{max-width:68ch;margin:0 0 1rem;color:var(--ink);opacity:.85;line-height:1.7}
-  @media(max-width:900px){.about-hero .hero-grid{grid-template-columns:1fr!important}.about-hero .about-portrait-slot{justify-self:center;max-width:220px!important}}</style>
+  @media(max-width:900px){.about-hero .hero-grid{grid-template-columns:1fr!important}.about-hero .about-portrait-slot{justify-self:center;max-width:220px!important}}
+  @media(min-width:901px){.about-hero .hero-grid{grid-template-columns:minmax(0,1fr) 170px!important}.about-hero .about-portrait-slot{max-width:170px!important}}
+  .about-why .feat-text{max-width:none!important}
+  .about-why h2{max-width:none!important}
+  @media(min-width:901px){.about-story-text{columns:2;column-gap:clamp(2.5rem,5vw,4.5rem)}.about-story-text p{max-width:none;break-inside:avoid}}</style>
 <link rel="apple-touch-icon" sizes="180x180" href="/images/icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">

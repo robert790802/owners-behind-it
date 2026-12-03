@@ -1412,7 +1412,16 @@
   @media(max-width:900px){.cc-hero-grid,.cc-price-grid{grid-template-columns:1fr}.cc-row{grid-template-columns:1fr;gap:.2rem}.cc-arrow{display:none}}
   .slot.cc-port{max-width:270px}
   .slot.cc-wide{max-width:520px}
-  .cc-found{margin:1.4rem 0 0;max-width:56ch;color:var(--ink);opacity:.85;line-height:1.65}</style>
+  .cc-found{margin:1.4rem 0 0;max-width:56ch;color:var(--ink);opacity:.85;line-height:1.65}
+  .cc-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;border:1px solid rgba(201,161,74,.4);border-radius:6px;background:#0a1628;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+  .cc-video figcaption a{color:var(--cream);font-weight:600;border-bottom:1px solid rgba(201,161,74,.6)}
+  .cc-price-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .cc-price-head h2{margin-bottom:.8rem}
+  .cc-price-head .cc-note{margin-top:0;max-width:46ch}
+  .cc-quotes{list-style:none;margin:2.4rem 0 0;padding:2rem 0 0;border-top:1px solid rgba(245,239,225,.14);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem clamp(2rem,5vw,4.5rem)}
+  .cc-quotes li{position:relative;padding-left:1.1rem;color:rgba(245,239,225,.85);line-height:1.6}
+  .cc-quotes li::before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--gold,#c9a14a)}
+  @media(max-width:900px){.cc-price-head,.cc-quotes{grid-template-columns:1fr}}</style>
 <link rel="apple-touch-icon" sizes="180x180" href="/images/icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
@@ -1446,7 +1455,7 @@
   "description": "Ninety days after her new website went live, Paola Ohlson says clients arrive already knowing her prices, and she doubled her wedding price. How Robert T. Szigeti takes care of clients after the build.",
   "isPartOf": {"@id": "https://ownersbehindit.com/#website"},
   "about": {"@id": "https://ownersbehindit.com/#business"},
-  "video": {"@type": "VideoObject", "name": "Paola Ohlson, ninety days after her new website", "description": "Paola Ohlson and Robert T. Szigeti talk about what changed in the three months after her new website went live.", "thumbnailUrl": "https://ownersbehindit.com/images/paola-ohlson-90-day-poster.jpg", "uploadDate": "2026-11-24", "embedUrl": "https://www.youtube-nocookie.com/embed/yFUhMtXFEuE"}
+  "video": {"@type": "VideoObject", "name": "Paola Ohlson, ninety days after her new website", "description": "Paola Ohlson and Robert T. Szigeti talk about what changed in the three months after her new website went live.", "thumbnailUrl": "https://ownersbehindit.com/images/paola-ohlson-90-day-poster.jpg", "uploadDate": "2026-11-24", "contentUrl": "https://ownersbehindit.com/videos/paola-ohlson-website-preview.mp4"}
 }
 </script>
   <script type="application/ld+json">
@@ -1532,11 +1541,10 @@
         <p class="hero-positioning">Paola Ohlson has photographed weddings, proposals and families on Florida&rsquo;s historic coast for over fifteen years. Three months after her new website went live, we sat down in her studio with the camera rolling. These are her words.</p>
       </div>
       <figure class="cc-video">
-        <button class="cc-yt" type="button" data-yt="yFUhMtXFEuE" aria-label="Play the full ninety-day conversation with Paola Ohlson">
-          <img src="/images/paola-ohlson-90-day-poster.jpg" width="1280" height="720" alt="Paola Ohlson and Robert T. Szigeti talking in her studio">
-          <span class="cc-play" aria-hidden="true"></span>
-        </button>
-        <figcaption>The full conversation, recorded 24 November 2026.</figcaption>
+        <video controls playsinline preload="none" poster="/images/paola-ohlson-90-day-poster.jpg" width="1280" height="720" aria-label="Paola Ohlson talks about her website ninety days after launch">
+          <source src="/videos/paola-ohlson-website-preview.mp4" type="video/mp4">
+        </video>
+        <figcaption><a href="https://youtu.be/yFUhMtXFEuE" target="_blank" rel="noopener">Watch the full video</a></figcaption>
       </figure>
     </div>
   </section>
@@ -1573,21 +1581,23 @@
 
   <section class="feat cc-navy" id="price" aria-labelledby="price-title">
     <div class="shell">
-      <span class="eyebrow light">The biggest change</span>
-      <h2 id="price-title">Her prices doubled, and clients kept booking.</h2>
-      <div class="cc-price-grid">
+      <div class="cc-price-head">
+        <div>
+          <span class="eyebrow light">The biggest change</span>
+          <h2 id="price-title">Her prices doubled, and clients kept booking.</h2>
+          <p class="cc-note">Before the new site, her prices had not moved since 2022. We compared what photographers with her experience charge, and the gap was about double.</p>
+        </div>
         <div class="cc-prices">
           <div class="cc-row"><span class="cc-k">Weddings</span><span class="cc-was">from $1,600</span><span class="cc-arrow" aria-hidden="true">&rarr;</span><span class="cc-now">from $3,200</span></div>
           <div class="cc-row"><span class="cc-k">Proposals</span><span class="cc-was">$450</span><span class="cc-arrow" aria-hidden="true">&rarr;</span><span class="cc-now">$650 &middot; $950 &middot; $1,250</span></div>
-          <p class="cc-note">Before the new site, her prices had not moved since 2022. We compared what photographers with her experience charge, and the gap was about double.</p>
         </div>
-        <ul class="dots cc-dots">
-          <li>&ldquo;It was not only pricing; it was really a lot deeper emotion attached to it.&rdquo;</li>
-          <li>&ldquo;You send me all the comparison and the reasons why. And I let go.&rdquo;</li>
-          <li>&ldquo;I would have done the same amount of work, but for a lot less.&rdquo; Now one shoot covers what used to take four or five, and she is &ldquo;at a better point financially.&rdquo;</li>
-          <li>The first proposal client at the new price &ldquo;did not blink,&rdquo; picked the middle package, and tipped her.</li>
-        </ul>
       </div>
+      <ul class="cc-quotes">
+        <li>&ldquo;It was not only pricing; it was really a lot deeper emotion attached to it.&rdquo;</li>
+        <li>&ldquo;You send me all the comparison and the reasons why. And I let go.&rdquo;</li>
+        <li>&ldquo;I would have done the same amount of work, but for a lot less.&rdquo; Now one shoot covers what used to take four or five, and she is &ldquo;at a better point financially.&rdquo;</li>
+        <li>The first proposal client at the new price &ldquo;did not blink,&rdquo; picked the middle package, and tipped her.</li>
+      </ul>
     </div>
   </section>
 
