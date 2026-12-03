@@ -1395,7 +1395,11 @@
   .about-hero .about-portrait-slot .signature-mark{background-color:var(--cream)!important}
   .about-hero .about-portrait-slot figcaption{color:var(--gold-light,#d4b15c)!important}
   .about-why .feat-text{max-width:760px}
-  @media(max-width:900px){.about-hero .hero-grid{grid-template-columns:1fr!important}.about-hero .about-portrait-slot{justify-self:center;max-width:260px}}</style>
+  @media(max-width:900px){.about-hero .hero-grid{grid-template-columns:1fr!important}.about-hero .about-portrait-slot{justify-self:center;max-width:260px}}
+  .about-hero .hero-grid{grid-template-columns:minmax(0,1fr) 240px!important;align-items:center!important}
+  .about-hero .about-portrait-slot{max-width:240px!important}
+  .about-story-text p{max-width:68ch;margin:0 0 1rem;color:var(--ink);opacity:.85;line-height:1.7}
+  @media(max-width:900px){.about-hero .hero-grid{grid-template-columns:1fr!important}.about-hero .about-portrait-slot{justify-self:center;max-width:220px!important}}</style>
 <link rel="apple-touch-icon" sizes="180x180" href="/images/icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
@@ -1530,13 +1534,15 @@
       <div class="feat-text">
         <span class="eyebrow">Why I work this way</span>
         <h2 id="why-title">I came to websites through real estate, but the work was always about people.</h2>
-        <p class="feat-lead">I love remodeling homes, but I was always more interested in the people.</p>
-        <ul class="dots">
-            <li><strong>People talk to me differently.</strong> Things come out they hadn&rsquo;t planned on saying. It took me a long time to realize that was my passion.</li>
-            <li><strong>Trust is the part websites skip.</strong> If I&rsquo;ve never met you, how do I believe what your website says?</li>
-            <li><strong>So I start with a conversation.</strong> I keep asking until we find what you stopped noticing years ago.</li>
-        </ul>
-        <p class="feat-link">I still buy and sell houses. That side lives at <a href="https://therobertszigeti.com">therobertszigeti.com</a>.</p>
+        <div class="about-story-text">
+          <p>I spent years sitting across from people, trying to understand them. Why they do what they do. What they are actually good at. I loved the buildings, but I was always more interested in the person.</p>
+          <p>People kept telling me they talk to me differently, that things come out they had not planned on saying. It took me a long time to realize that was not just a good conversation. It was the beginning of the work I was meant to build.</p>
+          <p>Here is what those years taught me. You can put the numbers up. You can say here is the service and here is what it costs. But if I have never met you, how do I know whether to trust you? How do I believe what you say?</p>
+          <p>That is the part most websites skip, and it is the only part that decides anything.</p>
+          <p>So I do not start with the site. I start with a conversation about you and the business, and I keep asking until we find the thing you stopped noticing years ago because you have lived with it. Then I build around that.</p>
+          <p>The best part is not the website. It is watching somebody hear their own story back and realize what they have been sitting on the whole time.</p>
+        </div>
+        <p class="feat-link">I still buy and sell houses. That side of my work lives at <a href="https://therobertszigeti.com">therobertszigeti.com</a>, the tools, the writing, the deals. I built that one too.</p>
         <p class="roles">Husband &middot; Dad &middot; Pilot &middot; Investor &middot; Problem Solver</p>
       </div>
     </div>
