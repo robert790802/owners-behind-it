@@ -1381,7 +1381,12 @@
   .approach-player figcaption{margin-top:.7rem;font-size:.85rem;color:rgba(245,239,225,.6);text-align:center}
   .approach-lead{max-width:60ch!important}
   .approach-link{color:var(--cream);font-weight:600;border-bottom:1px solid rgba(201,161,74,.6);white-space:nowrap}
-  @media(max-width:900px){.approach-grid{grid-template-columns:1fr!important}.approach-player{justify-self:center;width:min(100%,260px)}}</style>
+  @media(max-width:900px){.approach-grid{grid-template-columns:1fr!important}.approach-player{justify-self:center;width:min(100%,260px)}}
+  /* framed photo, 3 Dec */
+  .hero-photo{position:relative;overflow:visible!important;padding:10px;background:#f4eddf;border:0!important;border-radius:4px!important;box-shadow:0 24px 60px rgba(0,0,0,.4)!important}
+  .hero-photo img{border-radius:2px}
+  .hero-photo::before{content:"";position:absolute;inset:-14px;border:1px solid rgba(201,161,74,.45);border-radius:6px;pointer-events:none}
+  @media(max-width:900px){.hero-photo{margin-left:14px;margin-right:14px}}</style>
 <link rel="apple-touch-icon" sizes="180x180" href="/images/icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
