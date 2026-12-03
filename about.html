@@ -1376,7 +1376,20 @@
   .about-player video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#0a1628;border:1px solid rgba(201,161,74,.45);border-radius:6px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
   .about-player figcaption{margin-top:.75rem;font-size:.85rem;color:rgba(245,239,225,.6);text-align:center;line-height:1.5}
   .about-player figcaption a{color:var(--cream)}
-  @media(max-width:900px){.about-hero .hero-grid{grid-template-columns:1fr!important}.about-player{justify-self:center;width:min(100%,300px)}}</style>
+  @media(max-width:900px){.about-hero .hero-grid{grid-template-columns:1fr!important}.about-player{justify-self:center;width:min(100%,300px)}}
+  /* tighter sections, 3 Dec */
+  .feat,.close,.method{padding-top:clamp(3rem,6vh,4.25rem)!important;padding-bottom:clamp(3rem,6vh,4.25rem)!important}
+  .hero{padding:clamp(6.5rem,11vh,7.5rem) 0 clamp(2.5rem,5vh,3.5rem)!important}
+  .hero h1{font-size:clamp(2.5rem,4vw,3.8rem)!important}
+  .hero-photo{max-width:400px;justify-self:end}
+  .hero-actions-in{margin-top:1.6rem!important}
+  .hero-check{margin-top:1.1rem}
+  .invite2{padding:clamp(3rem,6vh,4rem) 0!important}
+  @media(max-width:900px){.hero{padding-top:6.5rem!important}.hero-photo{justify-self:start}}
+  .about-h1{font-size:clamp(2.2rem,3.4vw,3.1rem)!important}
+  .about-player{width:280px!important}
+  .about-hero .hero-grid{grid-template-columns:minmax(0,1fr) 280px!important}
+  @media(max-width:900px){.about-hero .hero-grid{grid-template-columns:1fr!important}}</style>
 <link rel="apple-touch-icon" sizes="180x180" href="/images/icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
