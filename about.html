@@ -1389,7 +1389,13 @@
   .about-h1{font-size:clamp(2.2rem,3.4vw,3.1rem)!important}
   .about-player{width:280px!important}
   .about-hero .hero-grid{grid-template-columns:minmax(0,1fr) 280px!important}
-  @media(max-width:900px){.about-hero .hero-grid{grid-template-columns:1fr!important}}</style>
+  @media(max-width:900px){.about-hero .hero-grid{grid-template-columns:1fr!important}}
+  .about-hero .hero-grid{grid-template-columns:minmax(0,1fr) 300px!important}
+  .about-hero .about-portrait-slot{max-width:300px;justify-self:end;position:relative;z-index:1}
+  .about-hero .about-portrait-slot .signature-mark{background-color:var(--cream)!important}
+  .about-hero .about-portrait-slot figcaption{color:var(--gold-light,#d4b15c)!important}
+  .about-why .feat-text{max-width:760px}
+  @media(max-width:900px){.about-hero .hero-grid{grid-template-columns:1fr!important}.about-hero .about-portrait-slot{justify-self:center;max-width:260px}}</style>
 <link rel="apple-touch-icon" sizes="180x180" href="/images/icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
@@ -1469,6 +1475,7 @@
     <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
       <a href="/#approach">My approach</a>
       <a href="/ohlson-before-after">A real result</a>
+        <a href="/client-care">Client care</a>
       <a href="/about">About me</a>
       <a href="/tools.html">Beyond the site</a>
       <a href="#invite">Let's talk</a>
@@ -1506,8 +1513,7 @@
         <span class="eyebrow light">About me</span>
         <h1 class="about-h1">It starts with understanding your business.</h1>
         <p class="hero-positioning">I&rsquo;m Robert. I build websites around the story, strengths and people behind a business, and custom tools around the problems that take up your day.</p>
-        <p class="hero-positioning">In this short introduction, I explain why we begin with a conversation and how what I learn shapes what we build together.</p>
-        <p class="about-q">If you could make one part of your business easier, what would it be?</p>
+                <p class="about-q">If you could make one part of your business easier, what would it be?</p>
         <div class="hero-actions hero-actions-left hero-actions-row hero-actions-in">
           <a class="button" href="https://calendly.com/robertszigeti/owners-behind-it" target="_blank" rel="noopener">Book a sit-down</a>
           <div class="hero-links">
@@ -1515,29 +1521,12 @@
             <a class="hero-step" href="#tell-me">Tell me about your business</a>
           </div>
         </div>
-        <details class="about-transcript">
-          <summary>Read the video transcript</summary>
-          <p>When someone lands on your website, do they understand why they should choose you?</p>
-          <p>I&rsquo;m Robert, the person behind Owners Behind It.</p>
-          <p>Your website might be someone&rsquo;s first introduction to your business. They need to understand what you do, who is behind the business, and what makes you the right fit for them.</p>
-          <p>That&rsquo;s why, before I build the website about your business, I want to sit down with you. I would love to know how you started, why this work matters to you, and of course how the customer appreciates your business.</p>
-          <p>That conversation helps me to bring out what makes your business yours, so your website gives people a reason to trust you and take the next step.</p>
-          <p>I bring the same curiosity to how your business works every day. What are you struggling with? What is taking your time? And where does the work get stuck?</p>
-          <p>Once we understand the problem, we can build a custom tool around it. Whether it&rsquo;s simplifying the process, saving your time, or making it easier for you and your customer, then we test it together and see if it actually helps.</p>
-          <p>So let me ask you: if you could make one part of your business easier, what would that be?</p>
-        </details>
       </div>
-      <figure class="about-player">
-        <video controls playsinline preload="none" poster="/images/owners-behind-it-introduction-poster.jpg" width="1080" height="1920" aria-label="Robert introduces Owners Behind It, website discovery, and custom business tools">
-          <source src="/videos/owners-behind-it-introduction.mp4" type="video/mp4">
-          Your browser does not support this video. <a href="/videos/owners-behind-it-introduction.mp4">Watch Robert&rsquo;s introduction</a>.
-        </video>
-        <figcaption>Watch Robert&rsquo;s introduction &middot; 1 min 18 sec<br>Music: &ldquo;Sanctuary&rdquo; by Torus on <a href="https://uppbeat.io/c/torus" target="_blank" rel="noopener">Uppbeat</a>.</figcaption>
-      </figure>
+      <figure class="slot portrait about-portrait-slot"><img src="/images/robert-portrait.jpg" width="1067" height="1600" alt="Robert T. Szigeti"><figcaption><span class="signature-mark portrait-signature" role="img" aria-label="Robert T. Szigeti signature"></span>The person behind this business</figcaption></figure>
     </div>
   </section>
   <section class="feat cream" id="why" aria-labelledby="why-title">
-    <div class="shell feat-grid about-why">
+    <div class="shell about-why">
       <div class="feat-text">
         <span class="eyebrow">Why I work this way</span>
         <h2 id="why-title">I came to websites through real estate, but the work was always about people.</h2>
@@ -1550,7 +1539,6 @@
         <p class="feat-link">I still buy and sell houses. That side lives at <a href="https://therobertszigeti.com">therobertszigeti.com</a>.</p>
         <p class="roles">Husband &middot; Dad &middot; Pilot &middot; Investor &middot; Problem Solver</p>
       </div>
-      <figure class="slot portrait about-portrait-slot"><img src="/images/robert-portrait.jpg" width="1067" height="1600" loading="lazy" alt="Robert T. Szigeti"><figcaption><span class="signature-mark portrait-signature" role="img" aria-label="Robert T. Szigeti signature"></span>The person behind this business</figcaption></figure>
     </div>
   </section>
   <section class="invite2 invite-bg" id="invite" aria-labelledby="invite-title">
