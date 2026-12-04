@@ -1388,23 +1388,34 @@
   .hero-photo::after{content:"";position:absolute;left:18px;top:18px;right:-18px;bottom:-18px;border:1px solid rgba(201,161,74,.6);border-radius:6px;z-index:0;pointer-events:none}
   @media(max-width:900px){.hero-photo{margin-right:18px}.hero-photo::after{left:12px;top:12px;right:-12px;bottom:-12px}}
 
-  .approach-link{white-space:normal!important}  /* 3 Dec: Google reviews */
-  .reviews{padding:clamp(3rem,6vh,4.25rem) 0}
-  .rv-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);align-items:end;margin-bottom:2.2rem}
-  .rv-head h2{color:var(--navy);margin:.6rem 0 0}
-  .rv-score{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem .8rem;color:var(--ink)}
-  .rv-num{font-family:var(--display);font-size:2.6rem;line-height:1;color:var(--navy)}
-  .rv-stars{color:var(--gold);letter-spacing:.12em;font-size:1.05rem}
-  .rv-count{font-size:.95rem;opacity:.75}
-  .rv-links{flex-basis:100%;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin-top:.5rem}
-  .rv-links a{color:var(--navy);font-weight:600;font-size:.95rem;border-bottom:1px solid rgba(201,161,74,.6);padding-bottom:2px}
-  .rv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,4vw,3.5rem);border-top:1px solid var(--line);padding-top:2rem}
+  .approach-link{white-space:normal!important}  
+  /* 4 Dec: 90-day proof band + compact reviews strip */
+  .proof90{background:var(--cream);padding:clamp(2.5rem,5vh,3.5rem) 0;border-top:3px solid var(--gold)}
+  .proof90-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .proof90 h2{color:var(--navy);margin:.6rem 0 0}
+  .proof90-lead{margin:0 0 1.2rem;color:var(--ink);font-size:1.05rem;line-height:1.6}
+  .proof90-lead strong{color:var(--navy)}
+  .proof90-link{color:var(--navy);font-weight:600;border-bottom:1px solid rgba(201,161,74,.6);padding-bottom:2px}
+  .ap-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.6rem}
+  .ap-watch{display:inline-flex;align-items:center;gap:.7rem;background:var(--gold);color:var(--navy);font-weight:600;font-size:.98rem;padding:.75rem 1.25rem .75rem .8rem;border-radius:2px;transition:background .2s}
+  .ap-watch:hover{background:var(--gold-light)}
+  .ap-play{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--navy);color:var(--gold-light);font-size:.7rem;padding-left:2px}
+  @media(max-width:900px){.proof90-grid{grid-template-columns:1fr;gap:1.2rem}}
+  @media(max-width:520px){.ap-watch{white-space:nowrap;font-size:.86rem;padding:.65rem 1rem .65rem .65rem;gap:.55rem}.ap-play{width:26px;height:26px}}
+  .rv-strip{background:var(--paper);padding:clamp(2rem,4vh,2.75rem) 0;border-top:1px solid var(--line)}
+  .rv-row{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,3.5vw,3rem);align-items:start}
+  .rv-score .eyebrow{display:block;margin-bottom:.6rem}
+  .rv-score .rv-top{display:flex;align-items:baseline;gap:.6rem}
+  .rv-num{font-family:var(--display);font-size:2.1rem;line-height:1;color:var(--navy)}
+  .rv-stars{color:var(--gold);letter-spacing:.1em;font-size:.95rem}
+  .rv-count{display:block;font-size:.88rem;color:var(--ink);opacity:.75;margin-top:.3rem}
+  .rv-links{display:flex;flex-direction:column;gap:.45rem;margin-top:.8rem}
+  .rv-links a{align-self:flex-start;color:var(--navy);font-weight:600;font-size:.88rem;border-bottom:1px solid rgba(201,161,74,.6);padding-bottom:2px}
   .rv-card{margin:0}
-  .rv-card .rv-stars{font-size:.95rem}
-  .rv-quote{margin:.7rem 0 0;padding-left:1.1rem;border-left:2px solid var(--gold);font-family:var(--display);font-style:italic;font-size:clamp(1.2rem,1.6vw,1.42rem);line-height:1.4;color:var(--navy)}
-  .rv-card figcaption{margin-top:1rem;padding-left:1.1rem;font-size:.92rem;color:var(--ink);opacity:.8}
-  .rv-card figcaption strong{color:var(--navy);opacity:1}
-  @media(max-width:900px){.rv-head,.rv-grid{grid-template-columns:1fr}.rv-head{gap:1.2rem}}
+  .rv-quote{margin:0;padding-left:1rem;border-left:2px solid var(--gold);font-family:var(--display);font-style:italic;font-size:1.12rem;line-height:1.4;color:var(--navy)}
+  .rv-card figcaption{margin-top:.6rem;padding-left:1rem;font-size:.85rem;color:var(--ink);opacity:.8}
+  .rv-card figcaption strong{color:var(--navy)}
+  @media(max-width:900px){.rv-row{grid-template-columns:1fr;gap:1.4rem}}
 </style>
 <link rel="apple-touch-icon" sizes="180x180" href="/images/icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
@@ -1746,39 +1757,24 @@
         <span class="eyebrow light">My approach</span>
         <h2 id="method-title">The build begins with discovery, not a template.</h2>
         <p class="approach-lead">We talk about why you started and what customers remember. Then I shape the story, build the tools that carry the work you repeat every week, and make it ready to be found on Google.</p>
-        <p class="approach-lead">Once it has been live long enough to tell, usually around ninety days, we sit down again to look at what changed.</p>
-        <p class="approach-lead"><a class="approach-link" href="/client-care">See what changed for Paola, a recent client, after ninety days &rarr;</a></p>
+        <p class="approach-lead">Once it has been live long enough to tell, usually around 90 days, we sit down again to look at what changed.</p>
       </div>
       <figure class="approach-player">
-        <video controls playsinline preload="none" poster="/images/owners-behind-it-introduction-poster.jpg" width="1080" height="1920" aria-label="Robert introduces Owners Behind It, website discovery, and custom business tools">
-          <source src="/videos/owners-behind-it-introduction.mp4" type="video/mp4">
+        <video controls playsinline preload="none" poster="/images/owners-behind-it-introduction-poster-discovery.jpg" width="1080" height="1920" aria-label="Robert introduces Owners Behind It, website discovery, and custom business tools">
+          <source src="/videos/owners-behind-it-first-visit.mp4" type="video/mp4">
         </video>
       </figure>
     </div>
   </section>
-  <section class="feat cream reviews" id="reviews" aria-labelledby="reviews-title">
-    <div class="shell">
-      <div class="rv-head">
-        <div>
-          <span class="eyebrow">Google reviews</span>
-          <h2 id="reviews-title">What owners said after we worked together.</h2>
-        </div>
-        <div class="rv-score">
-          <span class="rv-num">5.0</span><span class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="rv-count">2 reviews on Google</span>
-          <span class="rv-links"><a href="https://g.page/r/CR4a3WESvoPDEAE" target="_blank" rel="noopener">Read them on Google &rarr;</a><a href="https://g.page/r/CR4a3WESvoPDEAE/review" target="_blank" rel="noopener">Worked with me? Leave a review</a></span>
-        </div>
+  <section class="proof90" id="ninety-days" aria-labelledby="ninety-title">
+    <div class="shell proof90-grid">
+      <div>
+        <span class="eyebrow">Just 90 days after launch</span>
+        <h2 id="ninety-title">What already changed for a recent client.</h2>
       </div>
-      <div class="rv-grid">
-        <figure class="rv-card">
-          <span class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-          <blockquote class="rv-quote">&ldquo;He did not begin with design. He began with a series of long, searching interviews, and what he drew out of them was a way of seeing my own work that I could not have arrived at alone. The website he built from it is excellent. The clarity behind it is the real value.&rdquo;</blockquote>
-          <figcaption><strong>Anne McNamara</strong>, Anne McNamara HQ</figcaption>
-        </figure>
-        <figure class="rv-card">
-          <span class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-          <blockquote class="rv-quote">&ldquo;He was attentive, competent, and committed to have a site that represented my business, passion and the things that are important to me. He took the time to ask important questions, listen to core values, and use that in a way that made visitor connect at a different level.&rdquo;</blockquote>
-          <figcaption><strong>Paola Ohlson</strong>, Ohlson Photography</figcaption>
-        </figure>
+      <div>
+        <p class="proof90-lead"><strong>Paola Ohlson, a local photographer.</strong> Her prices doubled, her Google profile was finally set up right, and clients kept booking.</p>
+        <div class="ap-actions"><a class="ap-watch" href="/client-care"><span class="ap-play" aria-hidden="true">&#9654;</span>Watch the interview with Paola</a><a class="proof90-link" href="/client-care#came-over">See everything that changed&nbsp;&rarr;</a></div>
       </div>
     </div>
   </section>
@@ -1861,6 +1857,24 @@
         <p class="fineprint">What you send comes to me and no one else. It is never posted, shared, or used anywhere.</p>
       </div>
       </div>
+    </div>
+  </section>
+  <section class="rv-strip" id="reviews" aria-label="Google reviews">
+    <div class="shell rv-row">
+      <div class="rv-score">
+        <span class="eyebrow">Google reviews</span>
+        <div class="rv-top"><span class="rv-num">5.0</span><span class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+        <span class="rv-count">2 reviews on Google</span>
+        <span class="rv-links"><a href="https://g.page/r/CR4a3WESvoPDEAE" target="_blank" rel="noopener">Read them on Google &rarr;</a><a href="https://g.page/r/CR4a3WESvoPDEAE/review" target="_blank" rel="noopener">Worked with me? Leave a review</a></span>
+      </div>
+      <figure class="rv-card">
+        <blockquote class="rv-quote">&ldquo;He did not begin with design. He began with a series of long, searching interviews&hellip; The clarity behind it is the real value.&rdquo;</blockquote>
+        <figcaption><strong>Anne McNamara</strong>, Anne McNamara HQ</figcaption>
+      </figure>
+      <figure class="rv-card">
+        <blockquote class="rv-quote">&ldquo;He took the time to ask important questions, listen to core values&hellip; I have heard great comments about the look, functionality, and started to see results already.&rdquo;</blockquote>
+        <figcaption><strong>Paola Ohlson</strong>, Ohlson Photography</figcaption>
+      </figure>
     </div>
   </section>
 
