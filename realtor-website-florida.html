@@ -1688,6 +1688,13 @@ h.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click
   });
 })();
 </script>
+<style>/* 4 Dec: shorter FAQ */
+.faqs summary{padding:16px 34px 16px 0}.faqs summary::after{top:23px}.faqs details[open] summary::after{top:27px}
+.faqs details.faq-more{display:none}.faqs:not(.faq-open) details:nth-of-type(6){border-bottom:1px solid var(--line)}.faqs.faq-open details.faq-more{display:block}
+.faq-all{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.4rem;background:none;border:0;padding:0 0 3px;font:inherit;font-weight:600;color:var(--navy);border-bottom:1px solid rgba(201,161,74,.7);cursor:pointer}
+.faq-all:hover{border-bottom-color:var(--gold)}
+</style>
+<script>document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.faqs').forEach(function(f){var d=f.querySelectorAll(':scope > details');if(d.length<=8)return;for(var i=6;i<d.length;i++)d[i].classList.add('faq-more');var b=document.createElement('button');b.type='button';b.className='faq-all';b.textContent='See all '+d.length+' questions';b.addEventListener('click',function(){f.classList.add('faq-open');b.remove();});d[d.length-1].after(b);});});</script>
 </body>
 </html>
 
