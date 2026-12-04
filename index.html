@@ -1388,7 +1388,24 @@
   .hero-photo::after{content:"";position:absolute;left:18px;top:18px;right:-18px;bottom:-18px;border:1px solid rgba(201,161,74,.6);border-radius:6px;z-index:0;pointer-events:none}
   @media(max-width:900px){.hero-photo{margin-right:18px}.hero-photo::after{left:12px;top:12px;right:-12px;bottom:-12px}}
 
-  .approach-link{white-space:normal!important}</style>
+  .approach-link{white-space:normal!important}  /* 3 Dec: Google reviews */
+  .reviews{padding:clamp(3rem,6vh,4.25rem) 0}
+  .rv-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);align-items:end;margin-bottom:2.2rem}
+  .rv-head h2{color:var(--navy);margin:.6rem 0 0}
+  .rv-score{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem .8rem;color:var(--ink)}
+  .rv-num{font-family:var(--display);font-size:2.6rem;line-height:1;color:var(--navy)}
+  .rv-stars{color:var(--gold);letter-spacing:.12em;font-size:1.05rem}
+  .rv-count{font-size:.95rem;opacity:.75}
+  .rv-links{flex-basis:100%;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin-top:.5rem}
+  .rv-links a{color:var(--navy);font-weight:600;font-size:.95rem;border-bottom:1px solid rgba(201,161,74,.6);padding-bottom:2px}
+  .rv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,4vw,3.5rem);border-top:1px solid var(--line);padding-top:2rem}
+  .rv-card{margin:0}
+  .rv-card .rv-stars{font-size:.95rem}
+  .rv-quote{margin:.7rem 0 0;padding-left:1.1rem;border-left:2px solid var(--gold);font-family:var(--display);font-style:italic;font-size:clamp(1.2rem,1.6vw,1.42rem);line-height:1.4;color:var(--navy)}
+  .rv-card figcaption{margin-top:1rem;padding-left:1.1rem;font-size:.92rem;color:var(--ink);opacity:.8}
+  .rv-card figcaption strong{color:var(--navy);opacity:1}
+  @media(max-width:900px){.rv-head,.rv-grid{grid-template-columns:1fr}.rv-head{gap:1.2rem}}
+</style>
 <link rel="apple-touch-icon" sizes="180x180" href="/images/icon-180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
@@ -1737,6 +1754,32 @@
           <source src="/videos/owners-behind-it-introduction.mp4" type="video/mp4">
         </video>
       </figure>
+    </div>
+  </section>
+  <section class="feat cream reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="shell">
+      <div class="rv-head">
+        <div>
+          <span class="eyebrow">Google reviews</span>
+          <h2 id="reviews-title">What owners said after we worked together.</h2>
+        </div>
+        <div class="rv-score">
+          <span class="rv-num">5.0</span><span class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="rv-count">2 reviews on Google</span>
+          <span class="rv-links"><a href="https://g.page/r/CR4a3WESvoPDEAE" target="_blank" rel="noopener">Read them on Google &rarr;</a><a href="https://g.page/r/CR4a3WESvoPDEAE/review" target="_blank" rel="noopener">Worked with me? Leave a review</a></span>
+        </div>
+      </div>
+      <div class="rv-grid">
+        <figure class="rv-card">
+          <span class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote class="rv-quote">&ldquo;He did not begin with design. He began with a series of long, searching interviews, and what he drew out of them was a way of seeing my own work that I could not have arrived at alone. The website he built from it is excellent. The clarity behind it is the real value.&rdquo;</blockquote>
+          <figcaption><strong>Anne McNamara</strong>, Anne McNamara HQ</figcaption>
+        </figure>
+        <figure class="rv-card">
+          <span class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote class="rv-quote">&ldquo;He was attentive, competent, and committed to have a site that represented my business, passion and the things that are important to me. He took the time to ask important questions, listen to core values, and use that in a way that made visitor connect at a different level.&rdquo;</blockquote>
+          <figcaption><strong>Paola Ohlson</strong>, Ohlson Photography</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
   <section class="feat paper" id="missed" aria-labelledby="missed-title">
