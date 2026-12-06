@@ -2,3 +2,6 @@
 # /shirt for the first shirt, /shirt/<question> for each new question printed later.
 /shirt     /?from=shirt          302
 /shirt/*   /?from=shirt-:splat   302
+# The Owner Session retired 6 Dec 2026; its address goes to The Starting Point.
+/owner-session       /new-business-website  301!
+/owner-session.html  /new-business-website  301!
