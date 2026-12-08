@@ -1509,6 +1509,14 @@
 .np-lbl{opacity:.8}
 @media(max-width:700px){.np-lbl{display:none}}
 </style>
+<style id="office-photo-style">
+/* 8 Dec: the real office photo beside what the monthly plan covers */
+.cc-care-body{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,5vw,4.5rem);align-items:center;margin-top:2.2rem;padding-top:2rem;border-top:1px solid var(--line,rgba(10,22,40,.12))}
+.cc-care-body .cc-care-list{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0!important;padding-top:0!important;border-top:0!important}
+.cc-care-photo{margin:0}
+.cc-care-photo img{display:block;width:100%;height:auto;border-radius:4px;border:1px solid rgba(201,161,74,.35);box-shadow:0 16px 38px rgba(10,22,40,.18)}
+@media(max-width:900px){.cc-care-body{grid-template-columns:1fr}.cc-care-body .cc-care-list{grid-template-columns:1fr}}
+</style>
 </head>
 <body data-clarity-mask="true">
 
@@ -1629,14 +1637,14 @@
         </div>
         <p class="feat-lead">Every build includes a sit-down around ninety days after launch, because I want to know how the business is doing, not just the website. After launch, an optional plan keeps the site current. What it includes and costs depends on your business, and we work that out together before the build.</p>
       </div>
-      <ul class="dots cc-care-list">
+      <div class="cc-care-body"><figure class="cc-care-photo"><img src="/images/robert-office-working.jpg" width="1400" height="934" loading="lazy" alt="Robert T. Szigeti working on a client website at his desk"></figure><ul class="dots cc-care-list">
         <li><strong>Small updates, same day.</strong> New prices, a new photo, new hours, a new team member. Text me and it&rsquo;s done that day.</li>
         <li><strong>Hosting and security.</strong> No separate hosting bill. The site stays secure and running.</li>
         <li><strong>Your Google profile stays current.</strong> Hours, photos and details match the business.</li>
         <li><strong>The numbers, sent to you.</strong> How many people visit, how they find you, how you show up on Google.</li>
         <li><strong>New pages and new tools are quoted on their own,</strong> so you know the price before I start.</li>
         <li><strong>Plans start at $99 a month.</strong> The first six months, then month to month. You own the domain, the site and the Google profile from day one.</li>
-      </ul>
+      </ul></div>
     </div>
   </section>
   <section class="invite2 invite-bg" id="invite" aria-labelledby="invite-title">
