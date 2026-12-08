@@ -1248,8 +1248,13 @@
 </style>
 <style id="os-photo-style">
 /* 8 Dec: the real sit-down with Anne in What's included; Why start now uses the split layout */
-.os-sitdown{margin:0 0 clamp(2rem,4vh,2.8rem)}
-.os-sitdown img{display:block;width:100%;height:auto;border-radius:4px;border:1px solid rgba(201,161,74,.35);box-shadow:0 22px 50px rgba(0,0,0,.35)}
+.os-hero-photo{margin:0 0 1.6rem}
+.os-hero-photo img{display:block;width:100%;height:auto;border-radius:4px;border:1px solid rgba(201,161,74,.35);box-shadow:0 18px 44px rgba(0,0,0,.4)}
+.hero-right{min-width:0}
+.os-hero-act{margin-top:2rem}
+.os-hero-act .button{white-space:nowrap}
+.os-hero-act .hero-meta{font-family:var(--display);color:var(--lavender);font-size:.84rem;line-height:1.55;margin-top:1rem}
+@media(min-width:901px){.hero .hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)!important;align-items:start!important}}
 .os-why .feat-text{max-width:none}
 </style>
 </head>
@@ -1298,15 +1303,17 @@
         <span class="eyebrow light">The Owner Session &middot; $987</span>
         <h1><span>The Owner Session.</span> A website from <em>day one.</em></h1>
         <p class="hero-positioning">For a business that just opened, or is about to. We sit down first, then I build your two pages and set up your domain and your Google profile, right from the start. A website isn&rsquo;t a luxury. It&rsquo;s a must.</p>
+        <div class="os-hero-act"><div class="hero-actions">
+          <a class="button" href="https://calendly.com/robertszigeti/owners-behind-it" target="_blank" rel="noopener">Book a sit-down</a>
+        </div></div>
       </div>
+      <div class="hero-right"><figure class="os-hero-photo"><img src="/images/anne-sitdown.jpg" width="1800" height="1013" alt="Robert T. Szigeti in a sit-down with Anne McNamara in her office, listening while she explains"></figure>
       <div class="hero-side">
         <span class="label">One of the questions I ask</span>
         <p>Who is the first customer you picture, and why would they pick you?</p>
-        <div class="hero-actions">
-          <a class="button" href="https://calendly.com/robertszigeti/owners-behind-it" target="_blank" rel="noopener">Book a sit-down</a>
-        </div>
+        
         <p class="hero-meta">$987 &middot; two pages &middot; the sit-down included</p>
-      </div>
+      </div></div>
     </div>
   </section>
 
@@ -1332,10 +1339,9 @@
       <div class="method-head">
         <div>
           <span class="eyebrow light">What&rsquo;s included</span>
-          <h2 id="included-title">A good foundation, for $987.</h2>
+          <h2 id="included-title">Four things, done right from the start.</h2>
         </div>
       </div>
-      <figure class="os-sitdown"><img src="/images/anne-sitdown.jpg" width="1800" height="1013" loading="lazy" alt="Robert T. Szigeti in a sit-down with Anne McNamara in her office, listening while she explains"></figure>
       <div class="method-grid sp-grid">
         <article class="method-card"><h3>The sit-down.</h3><p>We talk about what you&rsquo;re starting and who it&rsquo;s for, before anything is built.</p></article>
         <article class="method-card"><h3>Two pages.</h3><p>Your home page and one more, written in your own words.</p></article>
