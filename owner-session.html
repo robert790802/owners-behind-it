@@ -1246,6 +1246,12 @@
 .np-lbl{opacity:.8}
 @media(max-width:700px){.np-lbl{display:none}}
 </style>
+<style id="os-photo-style">
+/* 8 Dec: the real sit-down with Anne in What's included; Why start now uses the split layout */
+.os-sitdown{margin:0 0 clamp(2rem,4vh,2.8rem)}
+.os-sitdown img{display:block;width:100%;height:auto;border-radius:4px;border:1px solid rgba(201,161,74,.35);box-shadow:0 22px 50px rgba(0,0,0,.35)}
+.os-why .feat-text{max-width:none}
+</style>
 </head>
 <body data-clarity-mask="true">
 
@@ -1305,18 +1311,19 @@
   </section>
 
   <section class="edge-t edge-b feat paper" id="why" aria-labelledby="why-title">
-    <div class="shell feat-grid">
+    <div class="shell feat-grid os-split os-why">
       <div class="feat-text">
         <span class="eyebrow">Why start now</span>
         <h2 id="why-title">Trust takes time. Start the clock on day one.</h2>
         <p class="feat-lead">Before someone calls a business they&rsquo;ve never heard of, they look it up. Your website is where they decide you&rsquo;re real.</p>
-        <ul class="dots">
+        
+      </div>
+      <ul class="dots">
           <li><strong>Google takes time.</strong> A brand-new website can take weeks to months before Google shows it, and longer before Google trusts it. That time starts the day your site goes live.</li>
           <li><strong>AI assistants are quicker.</strong> <a href="/qualifind-results">QualiFind</a>, a site I started building in August, got its first application through ChatGPT about five weeks later.</li>
           <li><strong>Everything connects to it.</strong> Your Google profile, your reviews, your social pages and your phone number all point back to one place you own.</li>
         </ul>
-      </div>
-      <figure class="slot portrait"><img src="/images/robert-portrait.jpg" width="1067" height="1600" loading="lazy" alt="Robert T. Szigeti"></figure>
+      
     </div>
   </section>
 
@@ -1328,6 +1335,7 @@
           <h2 id="included-title">A good foundation, for $987.</h2>
         </div>
       </div>
+      <figure class="os-sitdown"><img src="/images/anne-sitdown.jpg" width="1800" height="1013" loading="lazy" alt="Robert T. Szigeti in a sit-down with Anne McNamara in her office, listening while she explains"></figure>
       <div class="method-grid sp-grid">
         <article class="method-card"><h3>The sit-down.</h3><p>We talk about what you&rsquo;re starting and who it&rsquo;s for, before anything is built.</p></article>
         <article class="method-card"><h3>Two pages.</h3><p>Your home page and one more, written in your own words.</p></article>
