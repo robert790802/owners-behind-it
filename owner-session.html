@@ -1239,6 +1239,13 @@
 .edge-b{border-bottom:1px solid var(--gold,#c9a14a)!important;box-shadow:inset 0 -46px 46px -46px rgba(10,22,40,.56)!important}
 .edge-t.edge-b{box-shadow:inset 0 46px 46px -46px rgba(15,30,54,.6),inset 0 -46px 46px -46px rgba(10,22,40,.56)!important}
 </style>
+<style id="nav-phone-style">
+/* 8 Dec: direct line in the header */
+.nav-links a.nav-phone{display:inline-flex!important;align-items:center;gap:.45rem;white-space:nowrap}
+.np-ico{flex:none}
+.np-lbl{opacity:.8}
+@media(max-width:700px){.np-lbl{display:none}}
+</style>
 </head>
 <body data-clarity-mask="true">
 
@@ -1253,7 +1260,7 @@
         <a href="/client-care">Client care</a>
       <a href="/about">About me</a>
       <a href="/tools.html">Beyond the site</a>
-      <a href="#book">Let's talk</a>
+      <a class="nav-phone" href="tel:+13863073179" aria-label="Call or text Robert, 386-307-3179"><span class="np-lbl">Direct line</span> <svg class="np-ico" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>386-307-3179</a>
     </nav>
       <button class="nav-menu" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="bars" aria-hidden="true"></span><span class="lbl">Menu</span></button>
   </div>
