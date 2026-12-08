@@ -1298,7 +1298,29 @@
 .pp-img img{display:block;width:100%;height:auto}
 </style>
 
-<script>(function(){function fit(){document.querySelectorAll('.pp-screen iframe').forEach(function(f){var sc=f.parentNode,k=sc.clientWidth/390;f.style.transform='scale('+k+')';f.style.height=((sc.clientHeight-18)/k)+'px';});}window.addEventListener('resize',fit);document.addEventListener('DOMContentLoaded',fit);window.addEventListener('load',fit);})();</script>
+<script>(function(){function fit(){document.querySelectorAll('.pp-screen iframe').forEach(function(f){var sc=f.closest('.pp-screen'),k=sc.clientWidth/390;f.style.transform='scale('+k+')';f.style.height=((sc.clientHeight-18+64)/k)+'px';});}window.addEventListener('resize',fit);document.addEventListener('DOMContentLoaded',fit);window.addEventListener('load',fit);})();</script>
+<style id="pocket-hint-style">
+/* 8 Dec: wordless cue that the phones scroll: a one-time peek and a small bobbing arrow */
+.pp-screen{position:relative}
+.pp-peek{position:absolute;inset:18px 0 0 0}
+.pp-peek iframe{top:0!important}
+.pocket-phones.peek .pp-peek{animation:ppPeek 1.6s ease-in-out .2s 1}
+.pocket-phones.peek .pp-frame:nth-child(2) .pp-peek{animation-delay:.45s}
+.pocket-phones.peek .pp-frame:nth-child(3) .pp-peek{animation-delay:.7s}
+@keyframes ppPeek{0%,100%{transform:translateY(0)}45%,60%{transform:translateY(-58px)}}
+.pp-hint{position:absolute;left:50%;bottom:12px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:rgba(10,22,40,.72);box-shadow:0 2px 8px rgba(0,0,0,.25);pointer-events:none;z-index:3;animation:ppBob 1.8s ease-in-out infinite;transition:opacity .4s}
+.pp-hint::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-6px 0 0 -4px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg)}
+@keyframes ppBob{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+.pp-frame.touched .pp-hint{opacity:0}
+@media (prefers-reduced-motion:reduce){.pocket-phones.peek .pp-peek,.pp-hint{animation:none}}
+</style>
+<script>(function(){function go(){var g=document.querySelector('.pocket-phones');if(!g)return;
+var img=g.querySelector('.pp-img');
+function peekImg(){if(!img)return;var t0=null;function step(t){if(!t0)t0=t;var p=(t-t0)/1600;if(p>1){img.scrollTop=0;return;}var y=p<.45?p/.45:(p<.6?1:1-(p-.6)/.4);img.scrollTop=y*58;requestAnimationFrame(step);}setTimeout(function(){requestAnimationFrame(step)},450);}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){g.classList.add('peek');peekImg();io.disconnect();}},{threshold:.6});io.observe(g);}
+g.querySelectorAll('.pp-frame').forEach(function(f){['pointerenter','touchstart','wheel'].forEach(function(ev){f.addEventListener(ev,function(){f.classList.add('touched')},{passive:true})});});
+if(img)img.addEventListener('scroll',function(){img.closest('.pp-frame').classList.add('touched')},{passive:true});}
+if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);})();</script>
 </head>
 <body data-clarity-mask="true">
 
@@ -1418,7 +1440,7 @@
         </ul>
         <p class="feat-link feat-links"><a href="https://ohlsonphotography.com/pocket-business" target="_blank" rel="noopener">Open the business pocket &rarr;</a> <a href="https://ohlsonphotography.com/pocket" target="_blank" rel="noopener">Open the wedding pocket &rarr;</a></p>
       </div>
-      <figure class="slot pocket-phones"><div class="pp-frame"><span class="pp-island" aria-hidden="true"></span><div class="pp-screen"><iframe src="https://ohlsonphotography.com/pocket-business" title="Paola Ohlson business pocket, live" loading="lazy" allow="microphone"></iframe></div></div><div class="pp-frame"><span class="pp-island" aria-hidden="true"></span><div class="pp-screen"><div class="pp-img" tabindex="0" role="region" aria-label="Scroll the scan code screen"><img src="/images/ohlson-pocket-qr-business.jpg" width="900" height="1796" loading="lazy" alt="Paola Ohlson pocket QR code: I photograph businesses. But I capture who you really are."></div></div></div><div class="pp-frame"><span class="pp-island" aria-hidden="true"></span><div class="pp-screen"><iframe src="https://ohlsonphotography.com/pocket" title="Paola Ohlson wedding pocket with Tell Me, live" loading="lazy" allow="microphone"></iframe></div></div></figure>
+      <figure class="slot pocket-phones"><div class="pp-frame"><span class="pp-island" aria-hidden="true"></span><div class="pp-screen"><div class="pp-peek"><iframe src="https://ohlsonphotography.com/pocket-business" title="Paola Ohlson business pocket, live" loading="lazy" allow="microphone"></iframe></div><span class="pp-hint" aria-hidden="true"></span></div></div><div class="pp-frame"><span class="pp-island" aria-hidden="true"></span><div class="pp-screen"><div class="pp-img" tabindex="0" role="region" aria-label="Scroll the scan code screen"><img src="/images/ohlson-pocket-qr-business.jpg" width="900" height="1796" loading="lazy" alt="Paola Ohlson pocket QR code: I photograph businesses. But I capture who you really are."></div><span class="pp-hint" aria-hidden="true"></span></div></div><div class="pp-frame"><span class="pp-island" aria-hidden="true"></span><div class="pp-screen"><div class="pp-peek"><iframe src="https://ohlsonphotography.com/pocket" title="Paola Ohlson wedding pocket with Tell Me, live" loading="lazy" allow="microphone"></iframe></div><span class="pp-hint" aria-hidden="true"></span></div></div></figure>
     </div>
   </section>
 
